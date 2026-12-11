@@ -20,7 +20,7 @@ USER = os.environ.get("PROFILE_USER", "AnishMathewOommen")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 README = pathlib.Path(__file__).resolve().parent.parent / "README.md"
 API = "https://api.github.com/search/issues"
-STYLE = "style=flat-square"
+STYLE = "style=for-the-badge"
 
 ICON = {"merged": "&#9989;", "open": "&#128994;", "closed": "&#11036;"}
 
