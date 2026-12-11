@@ -8,8 +8,7 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Drepo%253Aultralytics%252Fultralytics%2520author%253AAnishMathewOommen%2520type%253Apr%2520is%253Amerged&query=%24.total_count&label=PRs%20merged%20into%20Ultralytics&style=for-the-badge&color=0b5394&logo=github&logoColor=white" alt="merged PRs" />
-<img src="https://img.shields.io/badge/Boson%20Motors-Autonomy%20Team-1f6feb?style=for-the-badge" alt="employer" />
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253AAnishMathewOommen%2520type%253Apr%2520is%253Amerged&query=%24.total_count&label=upstream%20PRs%20merged&style=for-the-badge&color=0b5394&logo=github&logoColor=white" alt="merged upstream PRs" /><img src="https://img.shields.io/badge/Boson%20Motors-Autonomy%20Team-1f6feb?style=for-the-badge" alt="employer" />
 <img src="https://img.shields.io/badge/Chennai,%20India-UTC%2B5%3A30-151b23?style=for-the-badge" alt="location" />
 <img src="https://komarev.com/ghpvc/?username=AnishMathewOommen&style=for-the-badge&color=1f6feb&label=PROFILE+VIEWS" alt="views" />
 
