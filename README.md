@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:00b4d8&height=170&section=header&text=Anish%20Mathew%20Oommen&fontColor=ffffff&fontSize=42&fontAlignY=35&desc=Robotics%20Software%20Engineer%20%C2%B7%20Computer%20Vision%20%C2%B7%20ROS&descAlignY=57&descSize=16" width="100%" alt="banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:00b4d8&height=170&section=header&text=Anish%20Mathew%20Oommen&fontColor=ffffff&fontSize=42&fontAlignY=35&desc=Robotics%20Software%20Engineer&descAlignY=57&descSize=16" width="100%" alt="banner" />
 
 <a href="https://github.com/AnishMathewOommen">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=760&lines=Robotics+software+engineer+%C2%B7+Chennai%2C+India;Camera+%2B+LiDAR+perception+for+off-road+autonomy;Open-source+contributor+%C2%B7+Ultralytics+YOLO%2C+depthai-ros;Side+projects+in+ML%2C+computer+vision+and+AI+agents" alt="what I do" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=780&lines=Robotics+software+engineer+%C2%B7+Chennai%2C+India;Autonomous+vehicle+software+%E2%80%94+perception%2C+ROS%2C+mapping%2C+deployment;Open-source+contributor+%C2%B7+Ultralytics+YOLO%2C+depthai-ros;Model+building%2C+AI+agents+and+side+projects+after+hours" alt="what I do" />
 </a>
 
 <br/>
@@ -18,27 +18,28 @@
 
 ## 👋 About
 
-I am a robotics software engineer based in Chennai, India.
+I am a robotics software engineer based in Chennai, India, currently at Boson Motors.
 
-**At work**, I build camera- and LiDAR-based perception for autonomous trucks and construction machines at Boson Motors — segmentation models, sensor fusion, and the safety-critical ROS nodes that decide when a vehicle brakes, all running on NVIDIA Jetson inside Docker.
+Most of my time goes into the software that makes an autonomous vehicle work. Perception is the part I own, but the job rarely stays in one lane — sensor integration, ROS nodes across ROS 1 and ROS 2, mapping, deployment on edge hardware, debugging on the actual machine, and whatever else the stack needs that week.
 
-**Outside work**, I build smaller machine-learning and computer-vision projects, send fixes upstream to the libraries I use every day, and I am currently learning AI agents and vision-language models.
+Away from work I keep building: training and fine-tuning models, computer-vision and data projects, upstream fixes to the libraries I use daily, and lately a lot of time spent on how AI agents are put together.
 
 ```yaml
 role:     Robotics Software Engineer II @ Boson Motors India   # intern Aug 2022 → full-time Aug 2023
-focus:    computer vision · sensor fusion · ROS 1 & ROS 2 · deployment on the edge
-learning: AI agents · vision-language models · LIO-SAM mapping
-open to:  applied CV / autonomy collaborations and open-source work
+work:     autonomous vehicle software — perception, sensor fusion, ROS 1 & ROS 2, mapping, edge deployment
+building: model training & fine-tuning · computer-vision side projects · AI agents
+open to:  applied ML / robotics collaborations and open-source work
 ```
 
-## 🚜 At work — perception for off-road autonomy
+## 🤖 At work
 
-The code is private, so here is the shape of it rather than the source:
+Autonomous vehicle and construction-machine software at Boson Motors. The code is private, so in outline:
 
-- **Segmentation models** — instance and semantic segmentation tuned for unstructured off-road scenes (Ultralytics YOLO on a ZED2i stereo camera), with label-locked tracking so object identities stop flickering frame to frame.
-- **LiDAR × camera fusion** — a C++ ROS node that decides which points are genuinely obstacles, using an O(1) per-pixel class lookup and a removable / protected / unknown policy.
-- **Safety-critical nodes** — obstacle-stop planning, stop-confirmation filtering to suppress false brakes, and a camera fault monitor that engages the brakes and recovers its own container.
-- **ROS 2 and tooling** — porting the stack to Humble with GPU-resident mask operations, plus Foxglove visualisation for live debugging.
+- **Perception** — camera and LiDAR models for obstacle detection and scene segmentation, plus the tracking and filtering that make their output usable on a moving machine.
+- **Sensor integration and fusion** — bringing stereo cameras, LiDAR and the rest of the sensor set together into something the vehicle can act on.
+- **Safety and reliability** — the logic that decides when the vehicle stops, and the monitoring that catches a sensor failing mid-shift.
+- **Mapping and localisation** — LIO-SAM based mapping.
+- **Platform work** — ROS 1 to ROS 2 migration, deployment on NVIDIA Jetson inside Docker, and visualisation tooling for debugging in the field.
 
 ## 🧪 Personal projects
 
