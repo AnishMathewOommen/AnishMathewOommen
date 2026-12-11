@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""Rebuild the open-source section of the profile README from the GitHub API.
+"""Rebuild the generated parts of the profile README from the GitHub API.
 
-Groups every pull request the user opened against repositories they do not own
-into one collapsible block per project. The summary line is a row of badges so
-that the project, its star count and the PR counts all sit on the same baseline.
+Two blocks are rewritten in place:
+  PRS  - the merged pull request count badge in the header
+  OSS  - one collapsible section per project contributed to
+
 Run by .github/workflows/update-profile.yml.
 """
 from __future__ import annotations
 
-import datetime as dt
 import json
 import os
 import pathlib
@@ -21,22 +21,33 @@ TOKEN = os.environ.get("GITHUB_TOKEN", "")
 README = pathlib.Path(__file__).resolve().parent.parent / "README.md"
 API = "https://api.github.com/search/issues"
 STYLE = "style=for-the-badge"
+PAGE_SIZE = 100
+MAX_PAGES = 10
 
 ICON = {"merged": "&#9989;", "open": "&#128994;", "closed": "&#11036;"}
 
 
 def api(query: str) -> list:
-    url = "{}?{}".format(API, urllib.parse.urlencode(
-        {"q": query, "sort": "created", "order": "desc", "per_page": 100}))
-    headers = {
-        "Accept": "application/vnd.github+json",
-        "User-Agent": "{}-profile-bot".format(USER),
-    }
-    if TOKEN:
-        headers["Authorization"] = "Bearer {}".format(TOKEN)
-    req = urllib.request.Request(url, headers=headers)
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return json.load(resp).get("items", [])
+    """Every result for a search query, following pagination."""
+    items: list = []
+    for page in range(1, MAX_PAGES + 1):
+        url = "{}?{}".format(API, urllib.parse.urlencode({
+            "q": query, "sort": "created", "order": "desc",
+            "per_page": PAGE_SIZE, "page": page,
+        }))
+        headers = {
+            "Accept": "application/vnd.github+json",
+            "User-Agent": "{}-profile-bot".format(USER),
+        }
+        if TOKEN:
+            headers["Authorization"] = "Bearer {}".format(TOKEN)
+        req = urllib.request.Request(url, headers=headers)
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            batch = json.load(resp).get("items", [])
+        items.extend(batch)
+        if len(batch) < PAGE_SIZE:
+            break
+    return items
 
 
 def repo_of(item: dict) -> str:
@@ -53,6 +64,13 @@ def date_of(item: dict) -> str:
     return (item.get("closed_at") or item.get("created_at") or "")[:10]
 
 
+def cell(text: str) -> str:
+    """Make a PR title safe as link text inside a markdown table."""
+    for char in ("|", "[", "]"):
+        text = text.replace(char, "\\" + char)
+    return " ".join(text.split())
+
+
 def esc(text: str) -> str:
     """Escape text for a static shields.io badge path."""
     return urllib.parse.quote(text.replace("_", "__").replace("-", "--"), safe="")
@@ -60,7 +78,6 @@ def esc(text: str) -> str:
 
 def img(src: str, alt: str) -> str:
     return '<img src="{}" alt="{}" />'.format(src, alt)
-
 
 def summary_badges(repo: str, merged: int, total: int) -> str:
     """A row of equal-height badges: project, stars, merged count, opened count."""
@@ -73,6 +90,7 @@ def summary_badges(repo: str, merged: int, total: int) -> str:
         img("{}/opened-{}-30363d?{}".format(base, total, STYLE), "{} opened".format(total)),
     ])
 
+
 def details_for(repo: str, items: list) -> str:
     merged = [i for i in items if i["_state"] == "merged"]
     rows = ["| | PR | Contribution | Date |", "| :--: | :-- | :-- | :-- |"]
@@ -81,7 +99,7 @@ def details_for(repo: str, items: list) -> str:
             ICON[item["_state"]],
             item["number"],
             item["html_url"],
-            item["title"].replace("|", "\\|"),
+            cell(item["title"]),
             item["html_url"],
             date_of(item),
         ))
@@ -90,8 +108,22 @@ def details_for(repo: str, items: list) -> str:
     return "\n".join(["<details>", summary, "", *rows, "", "</details>"])
 
 
+def swap(text: str, name: str, body: str) -> str:
+    """Replace the content between a pair of <!-- NAME:START/END --> markers."""
+    block = "\n".join(["<!-- {}:START -->".format(name), body, "<!-- {}:END -->".format(name)])
+    pattern = r"<!-- {0}:START -->.*?<!-- {0}:END -->".format(name)
+    new, count = re.subn(pattern, lambda _: block, text, flags=re.S)
+    if not count:
+        raise SystemExit("Marker {} missing from README.md".format(name))
+    return new
+
+
 def main() -> int:
     items = api("author:{} type:pr -user:{}".format(USER, USER))
+    if not items:
+        print("No pull requests returned; leaving README.md untouched.")
+        return 0
+
     for item in items:
         item["_state"] = state_of(item)
         item["_repo"] = repo_of(item)
@@ -105,24 +137,29 @@ def main() -> int:
         -sum(1 for i in by_repo[r] if i["_state"] == "merged"), -len(by_repo[r]), r))
 
     merged_total = sum(1 for i in items if i["_state"] == "merged")
+
+    badge = img(
+        "https://img.shields.io/badge/upstream%20PRs%20merged-{}-0b5394?{}"
+        "&logo=github&logoColor=white".format(merged_total, STYLE),
+        "{} pull requests merged upstream".format(merged_total))
+
     head = ("**{} pull requests merged** into {} project{} I do not own "
             "({} opened in total). Expand a project for every pull request.").format(
         merged_total, len(order), "" if len(order) == 1 else "s", len(items))
-
-    parts = ["<!-- OSS:START -->", head, ""]
+    sections = [head, ""]
     for repo in order:
-        parts.append(details_for(repo, by_repo[repo]))
-        parts.append("")
-    parts.append("<!-- OSS:END -->")
-    block = "\n".join(parts)
+        sections.append(details_for(repo, by_repo[repo]))
+        sections.append("")
 
     text = README.read_text(encoding="utf-8")
-    new = re.sub(r"<!-- OSS:START -->.*?<!-- OSS:END -->", lambda _: block, text, flags=re.S)
+    new = swap(text, "PRS", badge)
+    new = swap(new, "OSS", "\n".join(sections).rstrip())
     if new == text:
         print("No change.")
         return 0
     README.write_text(new, encoding="utf-8")
-    print("Updated: {} PRs across {} projects.".format(len(items), len(order)))
+    print("Updated: {} PRs, {} merged, {} projects.".format(
+        len(items), merged_total, len(order)))
     return 0
 
 
