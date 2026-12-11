@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:00b4d8&height=170&section=header&text=Anish%20Mathew%20Oommen&fontColor=ffffff&fontSize=42&fontAlignY=35&desc=Robotics%20Software%20Engineer&descAlignY=57&descSize=16" width="100%" alt="banner" />
 
 <a href="https://github.com/AnishMathewOommen">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=780&lines=Robotics+software+engineer+%C2%B7+Chennai%2C+India;Autonomous+vehicle+software+%E2%80%94+perception%2C+ROS%2C+mapping%2C+deployment;Open-source+contributor+%C2%B7+Ultralytics+YOLO%2C+depthai-ros;Model+building%2C+AI+agents+and+side+projects+after+hours" alt="what I do" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1200&color=58A6FF&center=true&vCenter=true&width=850&height=45&lines=Robotics+software+engineer+%C2%B7+Chennai%2C+India;Autonomous+vehicle+software+%E2%80%94+perception%2C+ROS%2C+mapping%2C+deployment;Open-source+contributor+%C2%B7+Ultralytics+YOLO%2C+depthai-ros;Model+building%2C+AI+agents+and+side+projects+after+hours" alt="what I do" />
 </a>
 
 <br/>
