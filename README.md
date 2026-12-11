@@ -96,7 +96,6 @@ open to:  applied ML / robotics collaborations and open-source work
 
 </details>
 
-<sub>&#9989; merged &middot; &#128994; open &middot; &#11036; closed &middot; auto-generated from the GitHub API, last refreshed 11 Dec 2026 UTC</sub>
 <!-- OSS:END -->
 
 > Mostly the unglamorous kind of fix: silent wrong-answer bugs, old-Python and old-CUDA breakage, export paths that fail on one version boundary. They come straight out of running these libraries on constrained edge hardware every day.
