@@ -98,8 +98,6 @@ open to:  applied ML / robotics collaborations and open-source work
 
 <!-- OSS:END -->
 
-> Mostly the unglamorous kind of fix: silent wrong-answer bugs, old-Python and old-CUDA breakage, export paths that fail on one version boundary. They come straight out of running these libraries on constrained edge hardware every day.
-
 ## 💻 Tech stack
 
 **Languages**
