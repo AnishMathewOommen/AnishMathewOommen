@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:00b4d8&height=170&section=header&text=Anish%20Mathew%20Oommen&fontColor=ffffff&fontSize=42&fontAlignY=35&desc=Robotics%20Software%20Engineer%20II%20%7C%20Perception%20for%20Autonomous%20Vehicles&descAlignY=57&descSize=16" width="100%" alt="banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:00b4d8&height=170&section=header&text=Anish%20Mathew%20Oommen&fontColor=ffffff&fontSize=42&fontAlignY=35&desc=Robotics%20Software%20Engineer%20%C2%B7%20Computer%20Vision%20%C2%B7%20ROS&descAlignY=57&descSize=16" width="100%" alt="banner" />
 
 <a href="https://github.com/AnishMathewOommen">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=720&lines=Camera+%2B+LiDAR+perception+for+off-road+autonomy;ROS+1+Noetic+%E2%86%92+ROS+2+Humble%2C+shipped+on+NVIDIA+Jetson;Upstream+contributor+to+Ultralytics+YOLO" alt="what I do" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=760&lines=Robotics+software+engineer+%C2%B7+Chennai%2C+India;Camera+%2B+LiDAR+perception+for+off-road+autonomy;Open-source+contributor+%C2%B7+Ultralytics+YOLO%2C+depthai-ros;Side+projects+in+ML%2C+computer+vision+and+AI+agents" alt="what I do" />
 </a>
 
 <br/>
 
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253AAnishMathewOommen%2520type%253Apr%2520is%253Amerged&query=%24.total_count&label=upstream%20PRs%20merged&style=for-the-badge&color=0b5394&logo=github&logoColor=white" alt="merged upstream PRs" /><img src="https://img.shields.io/badge/Boson%20Motors-Autonomy%20Team-1f6feb?style=for-the-badge" alt="employer" />
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253AAnishMathewOommen%2520type%253Apr%2520is%253Amerged&query=%24.total_count&label=upstream%20PRs%20merged&style=for-the-badge&color=0b5394&logo=github&logoColor=white" alt="merged upstream PRs" />
 <img src="https://img.shields.io/badge/Chennai,%20India-UTC%2B5%3A30-151b23?style=for-the-badge" alt="location" />
 <img src="https://komarev.com/ghpvc/?username=AnishMathewOommen&style=for-the-badge&color=1f6feb&label=PROFILE+VIEWS" alt="views" />
 
@@ -16,57 +16,36 @@
 
 ---
 
-I build the **camera- and LiDAR-based perception** that lets autonomous trucks and construction machines operate off-road — the segmentation models, the sensor-fusion filters, and the safety-critical ROS nodes that decide when the vehicle brakes. Everything I ship runs on **NVIDIA Jetson inside Docker, in the field, on real hardware**.
+## 👋 About
+
+I am a robotics software engineer based in Chennai, India.
+
+**At work**, I build camera- and LiDAR-based perception for autonomous trucks and construction machines at Boson Motors — segmentation models, sensor fusion, and the safety-critical ROS nodes that decide when a vehicle brakes, all running on NVIDIA Jetson inside Docker.
+
+**Outside work**, I build smaller machine-learning and computer-vision projects, send fixes upstream to the libraries I use every day, and I am currently learning AI agents and vision-language models.
 
 ```yaml
-role:      Robotics Software Engineer II @ Boson Motors India   # intern Aug 2022 → full-time Aug 2023
-owns:      camera + LiDAR perception model development, obstacle detection, safety nodes
-runtime:   ROS 1 Noetic & ROS 2 Humble · NVIDIA Jetson/Tegra · Docker · ZED2i stereo + LiDAR
-currently: upstreaming fixes to Ultralytics YOLO · LIO-SAM mapping · learning AI agents & VLMs
+role:     Robotics Software Engineer II @ Boson Motors India   # intern Aug 2022 → full-time Aug 2023
+focus:    computer vision · sensor fusion · ROS 1 & ROS 2 · deployment on the edge
+learning: AI agents · vision-language models · LIO-SAM mapping
+open to:  applied CV / autonomy collaborations and open-source work
 ```
 
-## 🛠 What I actually work on
+## 🚜 At work — perception for off-road autonomy
 
-| Domain | What I build | Representative work |
-| :-- | :-- | :-- |
-| **Perception models** | Instance & semantic segmentation tuned for unstructured off-road scenes | Prompt-free YOLOE instance segmentation and YOLO26 semantic segmentation nodes on ZED2i; label-locked tracking (BoTSORT + majority-vote identity) to kill flicker |
-| **Sensor fusion** | LiDAR × camera filtering that decides what is really an obstacle | C++ ROS node resolving every projected point through a `std::bitset<256>` lookup table — O(1) per pixel — with a three-tier removable / protected / unknown policy and a majority-vote 3D rescue pass |
-| **Safety-critical nodes** | The logic between "I see something" and "brake" | Obstacle-stop-planner tuning, time-based stop-confirmation filtering to suppress false brakes, nighttime insect false-positive elimination in LiDAR clustering (height + density + volume gates) |
-| **Reliability on the edge** | Nodes that survive a bad camera, a bad frame, and a long shift | Camera fault monitor detecting black / white / uniform frames, engaging brakes, publishing diagnostics and auto-recovering the container via the Docker socket |
-| **ROS 2 migration** | Moving the stack forward without losing throughput | Ported the semantic-segmentation pipeline to Humble with GPU-resident mask ops (`torch.isin`, GPU palette lookup) and a Foxglove marker bridge for live debugging |
-| **Mapping** | Localisation and map building | LIO-SAM |
+The code is private, so here is the shape of it rather than the source:
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=python,cpp,pytorch,opencv,docker,linux,git,github,githubactions,grafana,postgres,sqlite,anaconda,bash&theme=dark&perline=14" alt="stack" />
-<br/>
-<sub><b>Also:</b> ROS 1 / ROS 2 · Ultralytics YOLO · NumPy · Pandas · scikit-learn · Foxglove · InfluxDB · Jetson JetPack · Power BI</sub>
-</div>
+- **Segmentation models** — instance and semantic segmentation tuned for unstructured off-road scenes (Ultralytics YOLO on a ZED2i stereo camera), with label-locked tracking so object identities stop flickering frame to frame.
+- **LiDAR × camera fusion** — a C++ ROS node that decides which points are genuinely obstacles, using an O(1) per-pixel class lookup and a removable / protected / unknown policy.
+- **Safety-critical nodes** — obstacle-stop planning, stop-confirmation filtering to suppress false brakes, and a camera fault monitor that engages the brakes and recovers its own container.
+- **ROS 2 and tooling** — porting the stack to Humble with GPU-resident mask operations, plus Foxglove visualisation for live debugging.
 
-## 🌍 Open source
-
-<!-- OSS:START -->
-**12 merged upstream pull requests** across 3 projects - [luxonis/depthai-ros](https://github.com/luxonis/depthai-ros), [nightrome/spindle-lidar](https://github.com/nightrome/spindle-lidar), [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics).
-
-| Merged | Project | Contribution |
-| :-- | :-- | :-- |
-| `2026-12-10` | [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Return the model from the custom get_model() examples in the trainer docs](<https://github.com/ultralytics/ultralytics/pull/27656>) |
-| `2026-12-10` | [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Fix Adam/AdamW CUDA training crash on torch 2.0-2.4 with grayscale data, distillation or compile=True](<https://github.com/ultralytics/ultralytics/pull/27652>) |
-| `2026-12-10` | [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Fix benchmark() on Python 3.8 and raise the polars floor to 0.20.4](<https://github.com/ultralytics/ultralytics/pull/27650>) |
-| `2026-12-10` | [nightrome/spindle-lidar](https://github.com/nightrome/spindle-lidar) | [Fix spindle fit rejecting times stored as float seconds or milliseconds](<https://github.com/nightrome/spindle-lidar/pull/2>) |
-| `2026-12-09` | [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Load weights from folders with an apostrophe instead of failing or loading a different file](<https://github.com/ultralytics/ultralytics/pull/27631>) |
-| `2026-12-09` | [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Fix the ddp_cleanup docstring example raising AttributeError: source_data](<https://github.com/ultralytics/ultralytics/pull/27629>) |
-
-<sub>Auto-generated from the GitHub API &middot; last refreshed 11 Dec 2026 UTC</sub>
-<!-- OSS:END -->
-
-> Most of these are the unglamorous kind: silent wrong-answer bugs, old-Python and old-CUDA breakage, export paths that fail on one version boundary. They come straight out of running YOLO on constrained edge hardware every day.
-
-## 📦 Selected repositories
+## 🧪 Personal projects
 
 <div align="center">
 
 <a href="https://github.com/AnishMathewOommen/AI-Driven-Customer-Churn">
-<img src="https://github-stats-extended.vercel.app/api/pin/?username=AnishMathewOommen&repo=AI-Driven-Customer-Churn&theme=github_dark&hide_border=true" width="49%" alt="churn" />
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=AnishMathewOommen&repo=AI-Driven-Customer-Churn&theme=github_dark&hide_border=true" width="49%" alt="customer churn" />
 </a>
 <a href="https://github.com/AnishMathewOommen/Intelligent_smoking_behavior_analyzer">
 <img src="https://github-stats-extended.vercel.app/api/pin/?username=AnishMathewOommen&repo=Intelligent_smoking_behavior_analyzer&theme=github_dark&hide_border=true" width="49%" alt="smoking behaviour analyzer" />
@@ -79,6 +58,81 @@ currently: upstreaming fixes to Ultralytics YOLO · LIO-SAM mapping · learning 
 </a>
 
 </div>
+
+<sub>More side projects in progress — smaller computer-vision and AI-agent experiments will land here.</sub>
+
+## 🌍 Open source
+
+<!-- OSS:START -->
+_Refreshing from the GitHub API…_
+<!-- OSS:END -->
+
+> Mostly the unglamorous kind of fix: silent wrong-answer bugs, old-Python and old-CUDA breakage, export paths that fail on one version boundary. They come straight out of running these libraries on constrained edge hardware every day.
+
+## 💻 Tech stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Bash](https://img.shields.io/badge/bash-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-%23025E8C.svg?style=for-the-badge&logo=amazon-dynamodb&logoColor=white)
+
+**Robotics & autonomy**
+
+![ROS](https://img.shields.io/badge/ROS%201%20Noetic-%230A0FF9.svg?style=for-the-badge&logo=ros&logoColor=white)
+![ROS 2](https://img.shields.io/badge/ROS%202%20Humble-%2322314E.svg?style=for-the-badge&logo=ros&logoColor=white)
+![NVIDIA Jetson](https://img.shields.io/badge/NVIDIA%20Jetson-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+![ZED2i](https://img.shields.io/badge/ZED2i%20Stereo-00B3E3?style=for-the-badge&logo=stereolabs&logoColor=white)
+![LiDAR](https://img.shields.io/badge/LiDAR%20%26%20Point%20Clouds-4C6EF5?style=for-the-badge)
+![Foxglove](https://img.shields.io/badge/Foxglove-7B61FF?style=for-the-badge&logo=foxglove&logoColor=white)
+![LIO-SAM](https://img.shields.io/badge/LIO--SAM%20Mapping-1F8A70?style=for-the-badge)
+
+**Machine learning & computer vision**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
+![Ultralytics](https://img.shields.io/badge/Ultralytics%20YOLO-%230B2E4F.svg?style=for-the-badge&logo=yolo&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-%23FF6C37.svg?style=for-the-badge&logo=opencv&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
+![Seaborn](https://img.shields.io/badge/Seaborn-%230C55A5.svg?style=for-the-badge&logo=seaborn&logoColor=white)
+<br/>
+![Computer Vision](https://img.shields.io/badge/Computer%20Vision-%234CAF50.svg?style=for-the-badge)
+![Deep Learning](https://img.shields.io/badge/Deep%20Learning-%23007bff.svg?style=for-the-badge)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-%23FF9933.svg?style=for-the-badge)
+![NLP](https://img.shields.io/badge/NLP-%239C27B0.svg?style=for-the-badge)
+![VLMs](https://img.shields.io/badge/Vision--Language%20Models-%23E91E63.svg?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI%20Agents-%236A1B9A.svg?style=for-the-badge)
+
+**Tools & platforms**
+
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-%23F37626.svg?style=for-the-badge&logo=jupyter&logoColor=white)
+![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white)
+![MLflow](https://img.shields.io/badge/mlflow-%230194E2.svg?style=for-the-badge&logo=mlflow&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+
+**Data & dashboards**
+
+![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
+![InfluxDB](https://img.shields.io/badge/InfluxDB-22ADF6?style=for-the-badge&logo=InfluxDB&logoColor=white)
+![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white)
+![Power BI](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+
+**Design**
+
+![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white)
+![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)
+![Adobe InDesign](https://img.shields.io/badge/Adobe%20InDesign-49021F?style=for-the-badge&logo=adobeindesign&logoColor=FF3366)
+![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
 
 ## 📊 By the numbers
 
@@ -103,7 +157,7 @@ currently: upstreaming fixes to Ultralytics YOLO · LIO-SAM mapping · learning 
 
 ## 🤝 Get in touch
 
-Happy to talk about off-road perception, squeezing vision models onto Jetson, or anything ROS. Open to collaborating on applied computer-vision and autonomy projects.
+Happy to talk about perception and ROS, squeezing vision models onto the edge, or anything computer-vision adjacent. Open to collaborating on applied CV, autonomy and open-source projects.
 
 <div align="center">
 
@@ -111,6 +165,7 @@ Happy to talk about off-road perception, squeezing vision models onto Jetson, or
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anish-mathew-oommen/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/codeswithanish/)
 [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/user/anishmathewoommen/)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/anish_mathew_oommen)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00b4d8,50:1f6feb,100:0d1117&height=100&section=footer" width="100%" alt="footer" />
 
