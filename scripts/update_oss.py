@@ -109,15 +109,10 @@ def main() -> int:
             "({} opened in total). Expand a project for every pull request.").format(
         merged_total, len(order), "" if len(order) == 1 else "s", len(items))
 
-    legend = "&#9989; merged &middot; &#128994; open &middot; &#11036; closed"
-    stamp = dt.datetime.now(dt.timezone.utc).strftime("%d %b %Y")
-
     parts = ["<!-- OSS:START -->", head, ""]
     for repo in order:
         parts.append(details_for(repo, by_repo[repo]))
         parts.append("")
-    parts.append("<sub>{} &middot; auto-generated from the GitHub API, "
-                 "last refreshed {} UTC</sub>".format(legend, stamp))
     parts.append("<!-- OSS:END -->")
     block = "\n".join(parts)
 
