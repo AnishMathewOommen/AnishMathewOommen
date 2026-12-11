@@ -55,10 +55,10 @@ open to:  applied ML / robotics collaborations and open-source work
 ## 🌍 Open source
 
 <!-- OSS:START -->
-**12 merged** &middot; 15 opened in total, across 3 projects. Expand a project to see every pull request.
+**12 pull requests merged** into 3 projects I do not own (15 opened in total). Expand a project for every pull request.
 
 <details>
-<summary>&nbsp;<img src="https://img.shields.io/github/stars/ultralytics/ultralytics?style=for-the-badge&logo=github&logoColor=white&label=ultralytics/ultralytics&color=0b5394" alt="ultralytics/ultralytics stars" />&nbsp;&nbsp;<b>10 merged</b> &middot; 12 opened&nbsp;</summary>
+<summary>&nbsp;<img src="https://img.shields.io/badge/ultralytics%2Fultralytics-151b23?style=flat-square&logo=github&logoColor=white" alt="ultralytics/ultralytics" /> <img src="https://img.shields.io/github/stars/ultralytics/ultralytics?style=flat-square&label=stars&color=0b5394" alt="ultralytics/ultralytics stars" /> <img src="https://img.shields.io/badge/merged-10-2ea043?style=flat-square" alt="10 merged" /> <img src="https://img.shields.io/badge/opened-12-30363d?style=flat-square" alt="12 opened" /></summary>
 
 | | PR | Contribution | Date |
 | :--: | :-- | :-- | :-- |
@@ -78,7 +78,7 @@ open to:  applied ML / robotics collaborations and open-source work
 </details>
 
 <details>
-<summary>&nbsp;<img src="https://img.shields.io/github/stars/nightrome/spindle-lidar?style=for-the-badge&logo=github&logoColor=white&label=nightrome/spindle-lidar&color=0b5394" alt="nightrome/spindle-lidar stars" />&nbsp;&nbsp;<b>1 merged</b> &middot; 2 opened&nbsp;</summary>
+<summary>&nbsp;<img src="https://img.shields.io/badge/nightrome%2Fspindle--lidar-151b23?style=flat-square&logo=github&logoColor=white" alt="nightrome/spindle-lidar" /> <img src="https://img.shields.io/github/stars/nightrome/spindle-lidar?style=flat-square&label=stars&color=0b5394" alt="nightrome/spindle-lidar stars" /> <img src="https://img.shields.io/badge/merged-1-2ea043?style=flat-square" alt="1 merged" /> <img src="https://img.shields.io/badge/opened-2-30363d?style=flat-square" alt="2 opened" /></summary>
 
 | | PR | Contribution | Date |
 | :--: | :-- | :-- | :-- |
@@ -88,7 +88,7 @@ open to:  applied ML / robotics collaborations and open-source work
 </details>
 
 <details>
-<summary>&nbsp;<img src="https://img.shields.io/github/stars/luxonis/depthai-ros?style=for-the-badge&logo=github&logoColor=white&label=luxonis/depthai-ros&color=0b5394" alt="luxonis/depthai-ros stars" />&nbsp;&nbsp;<b>1 merged</b> &middot; 1 opened&nbsp;</summary>
+<summary>&nbsp;<img src="https://img.shields.io/badge/luxonis%2Fdepthai--ros-151b23?style=flat-square&logo=github&logoColor=white" alt="luxonis/depthai-ros" /> <img src="https://img.shields.io/github/stars/luxonis/depthai-ros?style=flat-square&label=stars&color=0b5394" alt="luxonis/depthai-ros stars" /> <img src="https://img.shields.io/badge/merged-1-2ea043?style=flat-square" alt="1 merged" /> <img src="https://img.shields.io/badge/opened-1-30363d?style=flat-square" alt="1 opened" /></summary>
 
 | | PR | Contribution | Date |
 | :--: | :-- | :-- | :-- |
