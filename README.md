@@ -46,18 +46,18 @@ currently: upstreaming fixes to Ultralytics YOLO · LIO-SAM mapping · learning 
 ## 🌍 Open source
 
 <!-- OSS:START -->
-**10 merged upstream pull requests** across 1 project — [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics).
+**12 merged upstream pull requests** across 3 projects - [luxonis/depthai-ros](https://github.com/luxonis/depthai-ros), [nightrome/spindle-lidar](https://github.com/nightrome/spindle-lidar), [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics).
 
 | Merged | Project | Contribution |
 | :-- | :-- | :-- |
-| `2026-12` | [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | Return the model from the custom `get_model()` examples in the trainer docs |
-| `2026-12` | [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | Fix Adam/AdamW CUDA training crash on torch 2.0–2.4 with grayscale data, distillation or `compile=True` |
-| `2026-12` | [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | Fix `benchmark()` on Python 3.8 and raise the polars floor to 0.20.4 |
-| `2026-12` | [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | Load weights from folders with an apostrophe instead of silently loading a different file |
-| `2026-12` | [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | Fix INT8 ONNX export failing with `AttributeError: INT4` on onnx older than 1.16 |
-| `2026-12` | [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | Fix silently wrong CPU predictions on PyTorch 1.8 with 9 or more CPUs |
+| `2026-12-10` | [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Return the model from the custom get_model() examples in the trainer docs](<https://github.com/ultralytics/ultralytics/pull/27656>) |
+| `2026-12-10` | [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Fix Adam/AdamW CUDA training crash on torch 2.0-2.4 with grayscale data, distillation or compile=True](<https://github.com/ultralytics/ultralytics/pull/27652>) |
+| `2026-12-10` | [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Fix benchmark() on Python 3.8 and raise the polars floor to 0.20.4](<https://github.com/ultralytics/ultralytics/pull/27650>) |
+| `2026-12-10` | [nightrome/spindle-lidar](https://github.com/nightrome/spindle-lidar) | [Fix spindle fit rejecting times stored as float seconds or milliseconds](<https://github.com/nightrome/spindle-lidar/pull/2>) |
+| `2026-12-09` | [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Load weights from folders with an apostrophe instead of failing or loading a different file](<https://github.com/ultralytics/ultralytics/pull/27631>) |
+| `2026-12-09` | [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Fix the ddp_cleanup docstring example raising AttributeError: source_data](<https://github.com/ultralytics/ultralytics/pull/27629>) |
 
-<sub>Auto-generated from the GitHub API &middot; refreshes daily</sub>
+<sub>Auto-generated from the GitHub API &middot; last refreshed 11 Dec 2026 UTC</sub>
 <!-- OSS:END -->
 
 > Most of these are the unglamorous kind: silent wrong-answer bugs, old-Python and old-CUDA breakage, export paths that fail on one version boundary. They come straight out of running YOLO on constrained edge hardware every day.
