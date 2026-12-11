@@ -31,16 +31,6 @@ building: model training & fine-tuning · computer-vision side projects · AI ag
 open to:  applied ML / robotics collaborations and open-source work
 ```
 
-## 🤖 At work
-
-Autonomous vehicle and construction-machine software at Boson Motors. The code is private, so in outline:
-
-- **Perception** — camera and LiDAR models for obstacle detection and scene segmentation, plus the tracking and filtering that make their output usable on a moving machine.
-- **Sensor integration and fusion** — bringing stereo cameras, LiDAR and the rest of the sensor set together into something the vehicle can act on.
-- **Safety and reliability** — the logic that decides when the vehicle stops, and the monitoring that catches a sensor failing mid-shift.
-- **Mapping and localisation** — LIO-SAM based mapping.
-- **Platform work** — ROS 1 to ROS 2 migration, deployment on NVIDIA Jetson inside Docker, and visualisation tooling for debugging in the field.
-
 ## 🧪 Personal projects
 
 <div align="center">
