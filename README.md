@@ -5,6 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1200&color=58A6FF&center=true&vCenter=true&width=850&height=45&lines=Robotics+software+engineer+%C2%B7+Chennai%2C+India;Autonomous+vehicle+software+%E2%80%94+perception%2C+ROS%2C+mapping%2C+deployment;Open-source+contributor+%C2%B7+Ultralytics+YOLO%2C+depthai-ros;Model+building%2C+AI+agents+and+side+projects+after+hours" alt="Robotics software engineer in Chennai, India" />
 
 <!-- PRS:START -->
+<img src="https://img.shields.io/badge/upstream%20PRs%20merged-12-0b5394?style=for-the-badge&logo=github&logoColor=white" alt="12 pull requests merged upstream" />
 <!-- PRS:END -->
 <img src="https://img.shields.io/badge/Chennai,%20India-UTC%2B5%3A30-151b23?style=for-the-badge" alt="Based in Chennai, India" />
 <img src="https://komarev.com/ghpvc/?username=AnishMathewOommen&style=for-the-badge&color=1f6feb&label=PROFILE+VIEWS" alt="Profile views" />
@@ -50,6 +51,46 @@ open to:  applied ML / robotics collaborations and open-source work
 ## 🌍 Open source
 
 <!-- OSS:START -->
+**12 pull requests merged** into 3 projects I do not own (15 opened in total). Expand a project for every pull request.
+
+<details>
+<summary>&nbsp;<img src="https://img.shields.io/badge/ultralytics%2Fultralytics-151b23?style=for-the-badge&logo=github&logoColor=white" alt="ultralytics/ultralytics" /> <img src="https://img.shields.io/github/stars/ultralytics/ultralytics?style=for-the-badge&label=stars&color=0b5394" alt="ultralytics/ultralytics stars" /> <img src="https://img.shields.io/badge/merged-10-2ea043?style=for-the-badge" alt="10 merged" /> <img src="https://img.shields.io/badge/opened-12-30363d?style=for-the-badge" alt="12 opened" /></summary>
+
+| | PR | Contribution | Date |
+| :--: | :-- | :-- | :-- |
+| &#11036; | [#27659](https://github.com/ultralytics/ultralytics/pull/27659) | [Raise the polars floor to 0.20.4, which Results.to_csv() and benchmark() need](https://github.com/ultralytics/ultralytics/pull/27659) | `2026-12-10` |
+| &#9989; | [#27656](https://github.com/ultralytics/ultralytics/pull/27656) | [Return the model from the custom get_model() examples in the trainer docs](https://github.com/ultralytics/ultralytics/pull/27656) | `2026-12-10` |
+| &#9989; | [#27652](https://github.com/ultralytics/ultralytics/pull/27652) | [Fix Adam/AdamW CUDA training crash on torch 2.0-2.4 with grayscale data, distillation or compile=True](https://github.com/ultralytics/ultralytics/pull/27652) | `2026-12-10` |
+| &#9989; | [#27650](https://github.com/ultralytics/ultralytics/pull/27650) | [Fix benchmark() on Python 3.8 and raise the polars floor to 0.20.4](https://github.com/ultralytics/ultralytics/pull/27650) | `2026-12-10` |
+| &#11036; | [#27646](https://github.com/ultralytics/ultralytics/pull/27646) | [Skip doctest examples that overwrite the user's Ultralytics settings](https://github.com/ultralytics/ultralytics/pull/27646) | `2026-12-09` |
+| &#9989; | [#27631](https://github.com/ultralytics/ultralytics/pull/27631) | [Load weights from folders with an apostrophe instead of failing or loading a different file](https://github.com/ultralytics/ultralytics/pull/27631) | `2026-12-09` |
+| &#9989; | [#27629](https://github.com/ultralytics/ultralytics/pull/27629) | [Fix the ddp_cleanup docstring example raising AttributeError: source_data](https://github.com/ultralytics/ultralytics/pull/27629) | `2026-12-09` |
+| &#9989; | [#27616](https://github.com/ultralytics/ultralytics/pull/27616) | [Fix INT8 ONNX export failing with "AttributeError: INT4" on onnx older than 1.16](https://github.com/ultralytics/ultralytics/pull/27616) | `2026-12-08` |
+| &#9989; | [#27612](https://github.com/ultralytics/ultralytics/pull/27612) | [Apply classes= when training and validating classification models](https://github.com/ultralytics/ultralytics/pull/27612) | `2026-12-08` |
+| &#9989; | [#27595](https://github.com/ultralytics/ultralytics/pull/27595) | [Fix SystemLogger() crashing on Python 3.8](https://github.com/ultralytics/ultralytics/pull/27595) | `2026-12-07` |
+| &#9989; | [#27585](https://github.com/ultralytics/ultralytics/pull/27585) | [Fix silently wrong CPU predictions on PyTorch 1.8 with 9 or more CPUs](https://github.com/ultralytics/ultralytics/pull/27585) | `2026-12-07` |
+| &#9989; | [#27582](https://github.com/ultralytics/ultralytics/pull/27582) | [Fix drive discovery for Platform disk metrics on Ubuntu 20.04, RHEL 8 and other util-linux<2.37 hosts](https://github.com/ultralytics/ultralytics/pull/27582) | `2026-12-07` |
+
+</details>
+
+<details>
+<summary>&nbsp;<img src="https://img.shields.io/badge/nightrome%2Fspindle--lidar-151b23?style=for-the-badge&logo=github&logoColor=white" alt="nightrome/spindle-lidar" /> <img src="https://img.shields.io/github/stars/nightrome/spindle-lidar?style=for-the-badge&label=stars&color=0b5394" alt="nightrome/spindle-lidar stars" /> <img src="https://img.shields.io/badge/merged-1-2ea043?style=for-the-badge" alt="1 merged" /> <img src="https://img.shields.io/badge/opened-2-30363d?style=for-the-badge" alt="2 opened" /></summary>
+
+| | PR | Contribution | Date |
+| :--: | :-- | :-- | :-- |
+| &#128994; | [#4](https://github.com/nightrome/spindle-lidar/pull/4) | [ROS support: PointCloud2 in bags and ROS 2 nodes](https://github.com/nightrome/spindle-lidar/pull/4) | `2026-12-11` |
+| &#9989; | [#2](https://github.com/nightrome/spindle-lidar/pull/2) | [Fix spindle fit rejecting times stored as float seconds or milliseconds](https://github.com/nightrome/spindle-lidar/pull/2) | `2026-12-10` |
+
+</details>
+
+<details>
+<summary>&nbsp;<img src="https://img.shields.io/badge/luxonis%2Fdepthai--ros-151b23?style=for-the-badge&logo=github&logoColor=white" alt="luxonis/depthai-ros" /> <img src="https://img.shields.io/github/stars/luxonis/depthai-ros?style=for-the-badge&label=stars&color=0b5394" alt="luxonis/depthai-ros stars" /> <img src="https://img.shields.io/badge/merged-1-2ea043?style=for-the-badge" alt="1 merged" /> <img src="https://img.shields.io/badge/opened-1-30363d?style=for-the-badge" alt="1 opened" /></summary>
+
+| | PR | Contribution | Date |
+| :--: | :-- | :-- | :-- |
+| &#9989; | [#779](https://github.com/luxonis/depthai-ros/pull/779) | [fix(driver): handle X_LINK_GATE state for RVC4 PoE device connection](https://github.com/luxonis/depthai-ros/pull/779) | `2026-05-05` |
+
+</details>
 <!-- OSS:END -->
 
 ## 💻 Tech stack
