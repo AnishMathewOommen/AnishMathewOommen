@@ -79,6 +79,7 @@ def esc(text: str) -> str:
 def img(src: str, alt: str) -> str:
     return '<img src="{}" alt="{}" />'.format(src, alt)
 
+
 def summary_badges(repo: str, merged: int, total: int) -> str:
     """A row of equal-height badges: project, stars, merged count, opened count."""
     base = "https://img.shields.io/badge"
