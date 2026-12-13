@@ -34,16 +34,16 @@ open to:  applied ML / robotics collaborations and open-source work
 <div align="center">
 
 <a href="https://github.com/AnishMathewOommen/AI-Driven-Customer-Churn">
-<img src="https://github-stats-extended.vercel.app/api/pin/?username=AnishMathewOommen&repo=AI-Driven-Customer-Churn&hide_border=true&bg_color=00000000&title_color=1f6feb&text_color=8b949e&icon_color=1f6feb" width="49%" alt="AI-Driven-Customer-Churn repository" />
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=AnishMathewOommen&repo=AI-Driven-Customer-Churn&hide_border=true&bg_color=00000000&title_color=1f6feb&text_color=8b949e&icon_color=1f6feb&v=2" width="49%" alt="AI-Driven-Customer-Churn repository" />
 </a>
 <a href="https://github.com/AnishMathewOommen/Intelligent_smoking_behavior_analyzer">
-<img src="https://github-stats-extended.vercel.app/api/pin/?username=AnishMathewOommen&repo=Intelligent_smoking_behavior_analyzer&hide_border=true&bg_color=00000000&title_color=1f6feb&text_color=8b949e&icon_color=1f6feb" width="49%" alt="Intelligent smoking behaviour analyzer repository" />
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=AnishMathewOommen&repo=Intelligent_smoking_behavior_analyzer&hide_border=true&bg_color=00000000&title_color=1f6feb&text_color=8b949e&icon_color=1f6feb&v=2" width="49%" alt="Intelligent smoking behaviour analyzer repository" />
 </a>
 <a href="https://github.com/AnishMathewOommen/Intelligent_credit_score_classifier">
-<img src="https://github-stats-extended.vercel.app/api/pin/?username=AnishMathewOommen&repo=Intelligent_credit_score_classifier&hide_border=true&bg_color=00000000&title_color=1f6feb&text_color=8b949e&icon_color=1f6feb" width="49%" alt="Intelligent credit score classifier repository" />
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=AnishMathewOommen&repo=Intelligent_credit_score_classifier&hide_border=true&bg_color=00000000&title_color=1f6feb&text_color=8b949e&icon_color=1f6feb&v=2" width="49%" alt="Intelligent credit score classifier repository" />
 </a>
 <a href="https://github.com/AnishMathewOommen/Netflix-Movie-Recommender">
-<img src="https://github-stats-extended.vercel.app/api/pin/?username=AnishMathewOommen&repo=Netflix-Movie-Recommender&hide_border=true&bg_color=00000000&title_color=1f6feb&text_color=8b949e&icon_color=1f6feb" width="49%" alt="Netflix movie recommender repository" />
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=AnishMathewOommen&repo=Netflix-Movie-Recommender&hide_border=true&bg_color=00000000&title_color=1f6feb&text_color=8b949e&icon_color=1f6feb&v=2" width="49%" alt="Netflix movie recommender repository" />
 </a>
 
 </div>
