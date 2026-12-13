@@ -161,8 +161,8 @@ open to:  applied ML / robotics collaborations and open-source work
 
 <div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=AnishMathewOommen&show_icons=true&include_all_commits=true&hide=stars,issues&hide_border=true&bg_color=00000000&title_color=1f6feb&text_color=8b949e&icon_color=1f6feb&rank_icon=github&card_width=440" height="160" alt="GitHub statistics" />
-<img src="https://streak-stats.demolab.com?user=AnishMathewOommen&hide_border=true&background=00000000&ring=1f6feb&fire=00b4d8&currStreakLabel=8b949e&sideLabels=8b949e&dates=6e7681&currStreakNum=58a6ff&sideNums=58a6ff&date_format=j%20M%5B%20Y%5D" height="160" alt="Contribution streak" />
+<img src="https://github-stats-extended.vercel.app/api?username=AnishMathewOommen&show_icons=true&include_all_commits=true&hide=stars,issues&hide_border=true&bg_color=00000000&title_color=1f6feb&text_color=8b949e&icon_color=1f6feb&rank_icon=github&card_width=440" height="140" alt="GitHub statistics" />
+<img src="https://streak-stats.demolab.com?user=AnishMathewOommen&hide_border=true&background=00000000&ring=1f6feb&fire=00b4d8&currStreakLabel=8b949e&sideLabels=8b949e&dates=6e7681&currStreakNum=58a6ff&sideNums=58a6ff&date_format=j%20M%5B%20Y%5D" height="140" alt="Contribution streak" />
 
 <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=AnishMathewOommen&layout=compact&hide_border=true&bg_color=00000000&title_color=1f6feb&text_color=8b949e&langs_count=8" height="150" alt="Most used languages" />
 
