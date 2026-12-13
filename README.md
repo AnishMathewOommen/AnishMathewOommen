@@ -51,7 +51,7 @@ open to:  applied ML / robotics collaborations and open-source work
 ## 🌍 Open source
 
 <!-- OSS:START -->
-**12 pull requests merged** into 3 projects I do not own (15 opened in total). Expand a project for every pull request.
+**12 pull requests merged** into 3 projects I do not own (16 opened in total). Expand a project for every pull request.
 
 <details>
 <summary>&nbsp;<img src="https://img.shields.io/badge/ultralytics%2Fultralytics-151b23?style=for-the-badge&logo=github&logoColor=white" alt="ultralytics/ultralytics" /> <img src="https://img.shields.io/github/stars/ultralytics/ultralytics?style=for-the-badge&label=stars&color=0b5394" alt="ultralytics/ultralytics stars" /> <img src="https://img.shields.io/badge/merged-10-2ea043?style=for-the-badge" alt="10 merged" /> <img src="https://img.shields.io/badge/opened-12-30363d?style=for-the-badge" alt="12 opened" /></summary>
@@ -74,10 +74,11 @@ open to:  applied ML / robotics collaborations and open-source work
 </details>
 
 <details>
-<summary>&nbsp;<img src="https://img.shields.io/badge/nightrome%2Fspindle--lidar-151b23?style=for-the-badge&logo=github&logoColor=white" alt="nightrome/spindle-lidar" /> <img src="https://img.shields.io/github/stars/nightrome/spindle-lidar?style=for-the-badge&label=stars&color=0b5394" alt="nightrome/spindle-lidar stars" /> <img src="https://img.shields.io/badge/merged-1-2ea043?style=for-the-badge" alt="1 merged" /> <img src="https://img.shields.io/badge/opened-2-30363d?style=for-the-badge" alt="2 opened" /></summary>
+<summary>&nbsp;<img src="https://img.shields.io/badge/nightrome%2Fspindle--lidar-151b23?style=for-the-badge&logo=github&logoColor=white" alt="nightrome/spindle-lidar" /> <img src="https://img.shields.io/github/stars/nightrome/spindle-lidar?style=for-the-badge&label=stars&color=0b5394" alt="nightrome/spindle-lidar stars" /> <img src="https://img.shields.io/badge/merged-1-2ea043?style=for-the-badge" alt="1 merged" /> <img src="https://img.shields.io/badge/opened-3-30363d?style=for-the-badge" alt="3 opened" /></summary>
 
 | | PR | Contribution | Date |
 | :--: | :-- | :-- | :-- |
+| &#128994; | [#6](https://github.com/nightrome/spindle-lidar/pull/6) | [Raise an error for a firing with more points than lasers](https://github.com/nightrome/spindle-lidar/pull/6) | `2026-12-13` |
 | &#128994; | [#4](https://github.com/nightrome/spindle-lidar/pull/4) | [ROS support: PointCloud2 in bags and ROS 2 nodes](https://github.com/nightrome/spindle-lidar/pull/4) | `2026-12-11` |
 | &#9989; | [#2](https://github.com/nightrome/spindle-lidar/pull/2) | [Fix spindle fit rejecting times stored as float seconds or milliseconds](https://github.com/nightrome/spindle-lidar/pull/2) | `2026-12-10` |
 
