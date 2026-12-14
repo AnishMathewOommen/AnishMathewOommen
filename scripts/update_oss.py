@@ -3,7 +3,8 @@
 
 Two blocks are rewritten in place:
   PRS  - the merged pull request count badge in the header
-  OSS  - one collapsible section per project contributed to
+  OSS  - one collapsible section per project contributed to, ordered by the
+         project's GitHub stars (most starred first)
 
 Run by .github/workflows/update-profile.yml.
 """
@@ -13,6 +14,8 @@ import json
 import os
 import pathlib
 import re
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -27,6 +30,33 @@ MAX_PAGES = 10
 ICON = {"merged": "&#9989;", "open": "&#128994;", "closed": "&#11036;"}
 
 
+def headers() -> dict:
+    out = {
+        "Accept": "application/vnd.github+json",
+        "User-Agent": "{}-profile-bot".format(USER),
+    }
+    if TOKEN:
+        out["Authorization"] = "Bearer {}".format(TOKEN)
+    return out
+
+
+def get_json(url: str, attempts: int = 3):
+    """GET a GitHub API URL, retrying briefly on transient failures."""
+    for attempt in range(1, attempts + 1):
+        try:
+            req = urllib.request.Request(url, headers=headers())
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                return json.load(resp)
+        except urllib.error.HTTPError as err:
+            # Retry only rate limits and server errors; anything else is final.
+            if err.code not in (403, 429, 500, 502, 503, 504) or attempt == attempts:
+                raise
+        except (urllib.error.URLError, TimeoutError):
+            if attempt == attempts:
+                raise
+        time.sleep(5 * attempt)
+
+
 def api(query: str) -> list:
     """Every result for a search query, following pagination."""
     items: list = []
@@ -35,19 +65,22 @@ def api(query: str) -> list:
             "q": query, "sort": "created", "order": "desc",
             "per_page": PAGE_SIZE, "page": page,
         }))
-        headers = {
-            "Accept": "application/vnd.github+json",
-            "User-Agent": "{}-profile-bot".format(USER),
-        }
-        if TOKEN:
-            headers["Authorization"] = "Bearer {}".format(TOKEN)
-        req = urllib.request.Request(url, headers=headers)
-        with urllib.request.urlopen(req, timeout=30) as resp:
-            batch = json.load(resp).get("items", [])
+        batch = get_json(url).get("items", [])
         items.extend(batch)
         if len(batch) < PAGE_SIZE:
             break
     return items
+
+
+def stars_of(repo: str) -> int:
+    """Current stargazer count of a repository (0 if it was deleted or hidden)."""
+    try:
+        data = get_json("https://api.github.com/repos/{}".format(repo))
+    except urllib.error.HTTPError as err:
+        if err.code in (404, 451):
+            return 0
+        raise
+    return int(data.get("stargazers_count", 0))
 
 
 def repo_of(item: dict) -> str:
@@ -134,8 +167,13 @@ def main() -> int:
     for item in items:
         by_repo.setdefault(item["_repo"], []).append(item)
 
+    # Most-starred project first; ties fall back to merged PRs, then PRs opened.
+    stars = {repo: stars_of(repo) for repo in by_repo}
     order = sorted(by_repo, key=lambda r: (
-        -sum(1 for i in by_repo[r] if i["_state"] == "merged"), -len(by_repo[r]), r))
+        -stars[r],
+        -sum(1 for i in by_repo[r] if i["_state"] == "merged"),
+        -len(by_repo[r]),
+        r))
 
     merged_total = sum(1 for i in items if i["_state"] == "merged")
 
@@ -151,6 +189,9 @@ def main() -> int:
     for repo in order:
         sections.append(details_for(repo, by_repo[repo]))
         sections.append("")
+
+    print("Order by stars: " + ", ".join(
+        "{} ({})".format(r, stars[r]) for r in order))
 
     text = README.read_text(encoding="utf-8")
     new = swap(text, "PRS", badge)
