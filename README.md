@@ -5,7 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1200&color=58A6FF&center=true&vCenter=true&width=850&height=45&lines=Robotics+software+engineer+%C2%B7+Chennai%2C+India;Autonomous+vehicle+software+%E2%80%94+perception%2C+ROS%2C+mapping%2C+deployment;Open-source+contributor+%C2%B7+Ultralytics+YOLO%2C+depthai-ros;Model+building%2C+AI+agents+and+side+projects+after+hours" alt="Robotics software engineer in Chennai, India" />
 
 <!-- PRS:START -->
-<img src="https://img.shields.io/badge/upstream%20PRs%20merged-12-0b5394?style=for-the-badge&logo=github&logoColor=white" alt="12 pull requests merged upstream" />
+<img src="https://img.shields.io/badge/upstream%20PRs%20merged-16-0b5394?style=for-the-badge&logo=github&logoColor=white" alt="16 pull requests merged upstream" />
 <!-- PRS:END -->
 <img src="https://img.shields.io/badge/Chennai,%20India-UTC%2B5%3A30-151b23?style=for-the-badge" alt="Based in Chennai, India" />
 <img src="https://komarev.com/ghpvc/?username=AnishMathewOommen&style=for-the-badge&color=1f6feb&label=PROFILE+VIEWS" alt="Profile views" />
@@ -51,7 +51,7 @@ open to:  applied ML / robotics collaborations and open-source work
 ## 🌍 Open source
 
 <!-- OSS:START -->
-**12 pull requests merged** into 3 projects I do not own (16 opened in total). Expand a project for every pull request.
+**16 pull requests merged** into 5 projects I do not own (25 opened in total). Expand a project for every pull request.
 
 <details>
 <summary>&nbsp;<img src="https://img.shields.io/badge/ultralytics%2Fultralytics-151b23?style=for-the-badge&logo=github&logoColor=white" alt="ultralytics/ultralytics" /> <img src="https://img.shields.io/github/stars/ultralytics/ultralytics?style=for-the-badge&label=stars&color=0b5394" alt="ultralytics/ultralytics stars" /> <img src="https://img.shields.io/badge/merged-10-2ea043?style=for-the-badge" alt="10 merged" /> <img src="https://img.shields.io/badge/opened-12-30363d?style=for-the-badge" alt="12 opened" /></summary>
@@ -74,10 +74,35 @@ open to:  applied ML / robotics collaborations and open-source work
 </details>
 
 <details>
-<summary>&nbsp;<img src="https://img.shields.io/badge/nightrome%2Fspindle--lidar-151b23?style=for-the-badge&logo=github&logoColor=white" alt="nightrome/spindle-lidar" /> <img src="https://img.shields.io/github/stars/nightrome/spindle-lidar?style=for-the-badge&label=stars&color=0b5394" alt="nightrome/spindle-lidar stars" /> <img src="https://img.shields.io/badge/merged-1-2ea043?style=for-the-badge" alt="1 merged" /> <img src="https://img.shields.io/badge/opened-3-30363d?style=for-the-badge" alt="3 opened" /></summary>
+<summary>&nbsp;<img src="https://img.shields.io/badge/rsasaki0109%2Flidar__slam-151b23?style=for-the-badge&logo=github&logoColor=white" alt="rsasaki0109/lidar_slam" /> <img src="https://img.shields.io/github/stars/rsasaki0109/lidar_slam?style=for-the-badge&label=stars&color=0b5394" alt="rsasaki0109/lidar_slam stars" /> <img src="https://img.shields.io/badge/merged-3-2ea043?style=for-the-badge" alt="3 merged" /> <img src="https://img.shields.io/badge/opened-4-30363d?style=for-the-badge" alt="4 opened" /></summary>
 
 | | PR | Contribution | Date |
 | :--: | :-- | :-- | :-- |
+| &#9989; | [#769](https://github.com/rsasaki0109/lidar_slam/pull/769) | [lidarslam-map: name itself in the pip package's help and next commands](https://github.com/rsasaki0109/lidar_slam/pull/769) | `2026-12-14` |
+| &#128994; | [#768](https://github.com/rsasaki0109/lidar_slam/pull/768) | [lidarslam-map: verify the map with the interpreter that runs the product](https://github.com/rsasaki0109/lidar_slam/pull/768) | `2026-12-13` |
+| &#9989; | [#767](https://github.com/rsasaki0109/lidar_slam/pull/767) | [lidarslam-map: map Livox CustomMsg bags with the core engine](https://github.com/rsasaki0109/lidar_slam/pull/767) | `2026-12-14` |
+| &#9989; | [#766](https://github.com/rsasaki0109/lidar_slam/pull/766) | [scanmatcher: fix IMU deskew when the scan starts outside the IMU buffer](https://github.com/rsasaki0109/lidar_slam/pull/766) | `2026-12-14` |
+
+</details>
+
+<details>
+<summary>&nbsp;<img src="https://img.shields.io/badge/SteveMacenski%2Fslam__toolbox-151b23?style=for-the-badge&logo=github&logoColor=white" alt="SteveMacenski/slam_toolbox" /> <img src="https://img.shields.io/github/stars/SteveMacenski/slam_toolbox?style=for-the-badge&label=stars&color=0b5394" alt="SteveMacenski/slam_toolbox stars" /> <img src="https://img.shields.io/badge/merged-1-2ea043?style=for-the-badge" alt="1 merged" /> <img src="https://img.shields.io/badge/opened-4-30363d?style=for-the-badge" alt="4 opened" /></summary>
+
+| | PR | Contribution | Date |
+| :--: | :-- | :-- | :-- |
+| &#9989; | [#931](https://github.com/SteveMacenski/slam_toolbox/pull/931) | [Apply debug_logging to the node's logger](https://github.com/SteveMacenski/slam_toolbox/pull/931) | `2026-12-13` |
+| &#128994; | [#930](https://github.com/SteveMacenski/slam_toolbox/pull/930) | [Save the map_name topic in the save_map service](https://github.com/SteveMacenski/slam_toolbox/pull/930) | `2026-12-13` |
+| &#11036; | [#929](https://github.com/SteveMacenski/slam_toolbox/pull/929) | [Mirror scan angles for upside-down lasers](https://github.com/SteveMacenski/slam_toolbox/pull/929) | `2026-12-14` |
+| &#128994; | [#928](https://github.com/SteveMacenski/slam_toolbox/pull/928) | [Fix localization crash when use_scan_matching is false](https://github.com/SteveMacenski/slam_toolbox/pull/928) | `2026-12-13` |
+
+</details>
+
+<details>
+<summary>&nbsp;<img src="https://img.shields.io/badge/nightrome%2Fspindle--lidar-151b23?style=for-the-badge&logo=github&logoColor=white" alt="nightrome/spindle-lidar" /> <img src="https://img.shields.io/github/stars/nightrome/spindle-lidar?style=for-the-badge&label=stars&color=0b5394" alt="nightrome/spindle-lidar stars" /> <img src="https://img.shields.io/badge/merged-1-2ea043?style=for-the-badge" alt="1 merged" /> <img src="https://img.shields.io/badge/opened-4-30363d?style=for-the-badge" alt="4 opened" /></summary>
+
+| | PR | Contribution | Date |
+| :--: | :-- | :-- | :-- |
+| &#128994; | [#7](https://github.com/nightrome/spindle-lidar/pull/7) | [Fix a crash on tiny bounds and several errors on edge-case inputs](https://github.com/nightrome/spindle-lidar/pull/7) | `2026-12-13` |
 | &#128994; | [#6](https://github.com/nightrome/spindle-lidar/pull/6) | [Raise an error for a firing with more points than lasers](https://github.com/nightrome/spindle-lidar/pull/6) | `2026-12-13` |
 | &#128994; | [#4](https://github.com/nightrome/spindle-lidar/pull/4) | [ROS support: PointCloud2 in bags and ROS 2 nodes](https://github.com/nightrome/spindle-lidar/pull/4) | `2026-12-11` |
 | &#9989; | [#2](https://github.com/nightrome/spindle-lidar/pull/2) | [Fix spindle fit rejecting times stored as float seconds or milliseconds](https://github.com/nightrome/spindle-lidar/pull/2) | `2026-12-10` |
