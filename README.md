@@ -5,7 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1200&color=58A6FF&center=true&vCenter=true&width=850&height=45&lines=Robotics+software+engineer+%C2%B7+Chennai%2C+India;Autonomous+vehicle+software+%E2%80%94+perception%2C+ROS%2C+mapping%2C+deployment;Open-source+contributor+%C2%B7+Ultralytics+YOLO%2C+depthai-ros;Model+building%2C+AI+agents+and+side+projects+after+hours" alt="Robotics software engineer in Chennai, India" />
 
 <!-- PRS:START -->
-<img src="https://img.shields.io/badge/upstream%20PRs%20merged-18-0b5394?style=for-the-badge&logo=github&logoColor=white" alt="18 pull requests merged upstream" />
+<img src="https://img.shields.io/badge/upstream%20PRs%20merged-19-0b5394?style=for-the-badge&logo=github&logoColor=white" alt="19 pull requests merged upstream" />
 <!-- PRS:END -->
 <img src="https://img.shields.io/badge/Chennai,%20India-UTC%2B5%3A30-151b23?style=for-the-badge" alt="Based in Chennai, India" />
 <img src="https://komarev.com/ghpvc/?username=AnishMathewOommen&style=for-the-badge&color=1f6feb&label=PROFILE+VIEWS" alt="Profile views" />
@@ -51,7 +51,7 @@ open to:  applied ML / robotics collaborations and open-source work
 ## 🌍 Open source
 
 <!-- OSS:START -->
-**18 pull requests merged** into 5 projects I do not own (27 opened in total). Expand a project for every pull request.
+**19 pull requests merged** into 5 projects I do not own (27 opened in total). Expand a project for every pull request.
 
 <details>
 <summary>&nbsp;<img src="https://img.shields.io/badge/ultralytics%2Fultralytics-151b23?style=for-the-badge&logo=github&logoColor=white" alt="ultralytics/ultralytics" /> <img src="https://img.shields.io/github/stars/ultralytics/ultralytics?style=for-the-badge&label=stars&color=0b5394" alt="ultralytics/ultralytics stars" /> <img src="https://img.shields.io/badge/merged-10-2ea043?style=for-the-badge" alt="10 merged" /> <img src="https://img.shields.io/badge/opened-12-30363d?style=for-the-badge" alt="12 opened" /></summary>
@@ -86,7 +86,7 @@ open to:  applied ML / robotics collaborations and open-source work
 </details>
 
 <details>
-<summary>&nbsp;<img src="https://img.shields.io/badge/SteveMacenski%2Fslam__toolbox-151b23?style=for-the-badge&logo=github&logoColor=white" alt="SteveMacenski/slam_toolbox" /> <img src="https://img.shields.io/github/stars/SteveMacenski/slam_toolbox?style=for-the-badge&label=stars&color=0b5394" alt="SteveMacenski/slam_toolbox stars" /> <img src="https://img.shields.io/badge/merged-2-2ea043?style=for-the-badge" alt="2 merged" /> <img src="https://img.shields.io/badge/opened-6-30363d?style=for-the-badge" alt="6 opened" /></summary>
+<summary>&nbsp;<img src="https://img.shields.io/badge/SteveMacenski%2Fslam__toolbox-151b23?style=for-the-badge&logo=github&logoColor=white" alt="SteveMacenski/slam_toolbox" /> <img src="https://img.shields.io/github/stars/SteveMacenski/slam_toolbox?style=for-the-badge&label=stars&color=0b5394" alt="SteveMacenski/slam_toolbox stars" /> <img src="https://img.shields.io/badge/merged-3-2ea043?style=for-the-badge" alt="3 merged" /> <img src="https://img.shields.io/badge/opened-6-30363d?style=for-the-badge" alt="6 opened" /></summary>
 
 | | PR | Contribution | Date |
 | :--: | :-- | :-- | :-- |
@@ -95,7 +95,7 @@ open to:  applied ML / robotics collaborations and open-source work
 | &#9989; | [#931](https://github.com/SteveMacenski/slam_toolbox/pull/931) | [Apply debug_logging to the node's logger](https://github.com/SteveMacenski/slam_toolbox/pull/931) | `2026-12-13` |
 | &#9989; | [#930](https://github.com/SteveMacenski/slam_toolbox/pull/930) | [Save the map_name topic in the save_map service](https://github.com/SteveMacenski/slam_toolbox/pull/930) | `2026-12-14` |
 | &#11036; | [#929](https://github.com/SteveMacenski/slam_toolbox/pull/929) | [Mirror scan angles for upside-down lasers](https://github.com/SteveMacenski/slam_toolbox/pull/929) | `2026-12-14` |
-| &#128994; | [#928](https://github.com/SteveMacenski/slam_toolbox/pull/928) | [Fix localization crash when use_scan_matching is false](https://github.com/SteveMacenski/slam_toolbox/pull/928) | `2026-12-13` |
+| &#9989; | [#928](https://github.com/SteveMacenski/slam_toolbox/pull/928) | [Fix localization crash when use_scan_matching is false](https://github.com/SteveMacenski/slam_toolbox/pull/928) | `2026-12-14` |
 
 </details>
 
