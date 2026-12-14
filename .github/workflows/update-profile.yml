@@ -22,8 +22,8 @@ jobs:
   oss-contributions:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - name: Rebuild the generated sections
@@ -55,7 +55,7 @@ jobs:
           outputs: |
             dist/snake-dark.svg?palette=github-dark
             dist/snake-light.svg
-      - uses: crazy-max/ghaction-github-pages@v4
+      - uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: output
           build_dir: dist
