@@ -2,7 +2,8 @@ name: Refresh profile
 
 on:
   schedule:
-    - cron: "17 1 * * *"
+    - cron: "7 * * * *"      # hourly: open-source section
+    - cron: "23 2 * * *"     # daily: contribution snake
   workflow_dispatch:
   push:
     branches: [main]
@@ -43,6 +44,8 @@ jobs:
           git push
 
   contribution-snake:
+    # hourly runs skip this; it only needs rebuilding once a day
+    if: github.event_name != 'schedule' || github.event.schedule == '23 2 * * *'
     runs-on: ubuntu-latest
     steps:
       - uses: Platane/snk@v3
