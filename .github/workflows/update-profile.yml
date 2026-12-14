@@ -2,7 +2,7 @@ name: Refresh profile
 
 on:
   schedule:
-    - cron: "7 * * * *"      # hourly: open-source section
+    - cron: "30 0,7,13 * * *"  # 06:00, 13:00, 19:00 IST (cron is UTC): open-source section
     - cron: "23 2 * * *"     # daily: contribution snake
   workflow_dispatch:
   push:
@@ -44,7 +44,7 @@ jobs:
           git push
 
   contribution-snake:
-    # hourly runs skip this; it only needs rebuilding once a day
+    # the 3x-daily open-source runs skip this; it only needs rebuilding once a day
     if: github.event_name != 'schedule' || github.event.schedule == '23 2 * * *'
     runs-on: ubuntu-latest
     steps:
