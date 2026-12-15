@@ -54,7 +54,7 @@ open to:  applied ML / robotics collaborations and open-source work
 **19 pull requests merged** into 5 projects I do not own (27 opened in total). Expand a project for every pull request.
 
 <details>
-<summary>&nbsp;<img src="https://img.shields.io/badge/ultralytics%2Fultralytics-151b23?style=for-the-badge&logo=github&logoColor=white" alt="ultralytics/ultralytics" /> <img src="https://img.shields.io/github/stars/ultralytics/ultralytics?style=for-the-badge&label=stars&color=0b5394" alt="ultralytics/ultralytics stars" /> <img src="https://img.shields.io/badge/merged-10-2ea043?style=for-the-badge" alt="10 merged" /> <img src="https://img.shields.io/badge/opened-12-30363d?style=for-the-badge" alt="12 opened" /></summary>
+<summary>&nbsp;<a href="https://github.com/ultralytics/ultralytics"><img src="https://img.shields.io/badge/ultralytics%2Fultralytics-151b23?style=for-the-badge&logo=github&logoColor=white" alt="ultralytics/ultralytics" /></a> <a href="https://github.com/ultralytics/ultralytics/stargazers"><img src="https://img.shields.io/github/stars/ultralytics/ultralytics?style=for-the-badge&label=stars&color=0b5394" alt="ultralytics/ultralytics stars" /></a> <a href="https://github.com/ultralytics/ultralytics/pulls?q=is%3Apr+author%3AAnishMathewOommen+is%3Amerged"><img src="https://img.shields.io/badge/merged-10-2ea043?style=for-the-badge" alt="10 merged" /></a> <a href="https://github.com/ultralytics/ultralytics/pulls?q=is%3Apr+author%3AAnishMathewOommen"><img src="https://img.shields.io/badge/opened-12-30363d?style=for-the-badge" alt="12 opened" /></a></summary>
 
 | | PR | Contribution | Date |
 | :--: | :-- | :-- | :-- |
@@ -74,7 +74,7 @@ open to:  applied ML / robotics collaborations and open-source work
 </details>
 
 <details>
-<summary>&nbsp;<img src="https://img.shields.io/badge/SteveMacenski%2Fslam__toolbox-151b23?style=for-the-badge&logo=github&logoColor=white" alt="SteveMacenski/slam_toolbox" /> <img src="https://img.shields.io/github/stars/SteveMacenski/slam_toolbox?style=for-the-badge&label=stars&color=0b5394" alt="SteveMacenski/slam_toolbox stars" /> <img src="https://img.shields.io/badge/merged-3-2ea043?style=for-the-badge" alt="3 merged" /> <img src="https://img.shields.io/badge/opened-6-30363d?style=for-the-badge" alt="6 opened" /></summary>
+<summary>&nbsp;<a href="https://github.com/SteveMacenski/slam_toolbox"><img src="https://img.shields.io/badge/SteveMacenski%2Fslam__toolbox-151b23?style=for-the-badge&logo=github&logoColor=white" alt="SteveMacenski/slam_toolbox" /></a> <a href="https://github.com/SteveMacenski/slam_toolbox/stargazers"><img src="https://img.shields.io/github/stars/SteveMacenski/slam_toolbox?style=for-the-badge&label=stars&color=0b5394" alt="SteveMacenski/slam_toolbox stars" /></a> <a href="https://github.com/SteveMacenski/slam_toolbox/pulls?q=is%3Apr+author%3AAnishMathewOommen+is%3Amerged"><img src="https://img.shields.io/badge/merged-3-2ea043?style=for-the-badge" alt="3 merged" /></a> <a href="https://github.com/SteveMacenski/slam_toolbox/pulls?q=is%3Apr+author%3AAnishMathewOommen"><img src="https://img.shields.io/badge/opened-6-30363d?style=for-the-badge" alt="6 opened" /></a></summary>
 
 | | PR | Contribution | Date |
 | :--: | :-- | :-- | :-- |
@@ -88,7 +88,7 @@ open to:  applied ML / robotics collaborations and open-source work
 </details>
 
 <details>
-<summary>&nbsp;<img src="https://img.shields.io/badge/rsasaki0109%2Flidar__slam-151b23?style=for-the-badge&logo=github&logoColor=white" alt="rsasaki0109/lidar_slam" /> <img src="https://img.shields.io/github/stars/rsasaki0109/lidar_slam?style=for-the-badge&label=stars&color=0b5394" alt="rsasaki0109/lidar_slam stars" /> <img src="https://img.shields.io/badge/merged-4-2ea043?style=for-the-badge" alt="4 merged" /> <img src="https://img.shields.io/badge/opened-4-30363d?style=for-the-badge" alt="4 opened" /></summary>
+<summary>&nbsp;<a href="https://github.com/rsasaki0109/lidar_slam"><img src="https://img.shields.io/badge/rsasaki0109%2Flidar__slam-151b23?style=for-the-badge&logo=github&logoColor=white" alt="rsasaki0109/lidar_slam" /></a> <a href="https://github.com/rsasaki0109/lidar_slam/stargazers"><img src="https://img.shields.io/github/stars/rsasaki0109/lidar_slam?style=for-the-badge&label=stars&color=0b5394" alt="rsasaki0109/lidar_slam stars" /></a> <a href="https://github.com/rsasaki0109/lidar_slam/pulls?q=is%3Apr+author%3AAnishMathewOommen+is%3Amerged"><img src="https://img.shields.io/badge/merged-4-2ea043?style=for-the-badge" alt="4 merged" /></a> <a href="https://github.com/rsasaki0109/lidar_slam/pulls?q=is%3Apr+author%3AAnishMathewOommen"><img src="https://img.shields.io/badge/opened-4-30363d?style=for-the-badge" alt="4 opened" /></a></summary>
 
 | | PR | Contribution | Date |
 | :--: | :-- | :-- | :-- |
@@ -100,7 +100,7 @@ open to:  applied ML / robotics collaborations and open-source work
 </details>
 
 <details>
-<summary>&nbsp;<img src="https://img.shields.io/badge/luxonis%2Fdepthai--ros-151b23?style=for-the-badge&logo=github&logoColor=white" alt="luxonis/depthai-ros" /> <img src="https://img.shields.io/github/stars/luxonis/depthai-ros?style=for-the-badge&label=stars&color=0b5394" alt="luxonis/depthai-ros stars" /> <img src="https://img.shields.io/badge/merged-1-2ea043?style=for-the-badge" alt="1 merged" /> <img src="https://img.shields.io/badge/opened-1-30363d?style=for-the-badge" alt="1 opened" /></summary>
+<summary>&nbsp;<a href="https://github.com/luxonis/depthai-ros"><img src="https://img.shields.io/badge/luxonis%2Fdepthai--ros-151b23?style=for-the-badge&logo=github&logoColor=white" alt="luxonis/depthai-ros" /></a> <a href="https://github.com/luxonis/depthai-ros/stargazers"><img src="https://img.shields.io/github/stars/luxonis/depthai-ros?style=for-the-badge&label=stars&color=0b5394" alt="luxonis/depthai-ros stars" /></a> <a href="https://github.com/luxonis/depthai-ros/pulls?q=is%3Apr+author%3AAnishMathewOommen+is%3Amerged"><img src="https://img.shields.io/badge/merged-1-2ea043?style=for-the-badge" alt="1 merged" /></a> <a href="https://github.com/luxonis/depthai-ros/pulls?q=is%3Apr+author%3AAnishMathewOommen"><img src="https://img.shields.io/badge/opened-1-30363d?style=for-the-badge" alt="1 opened" /></a></summary>
 
 | | PR | Contribution | Date |
 | :--: | :-- | :-- | :-- |
@@ -109,7 +109,7 @@ open to:  applied ML / robotics collaborations and open-source work
 </details>
 
 <details>
-<summary>&nbsp;<img src="https://img.shields.io/badge/nightrome%2Fspindle--lidar-151b23?style=for-the-badge&logo=github&logoColor=white" alt="nightrome/spindle-lidar" /> <img src="https://img.shields.io/github/stars/nightrome/spindle-lidar?style=for-the-badge&label=stars&color=0b5394" alt="nightrome/spindle-lidar stars" /> <img src="https://img.shields.io/badge/merged-1-2ea043?style=for-the-badge" alt="1 merged" /> <img src="https://img.shields.io/badge/opened-4-30363d?style=for-the-badge" alt="4 opened" /></summary>
+<summary>&nbsp;<a href="https://github.com/nightrome/spindle-lidar"><img src="https://img.shields.io/badge/nightrome%2Fspindle--lidar-151b23?style=for-the-badge&logo=github&logoColor=white" alt="nightrome/spindle-lidar" /></a> <a href="https://github.com/nightrome/spindle-lidar/stargazers"><img src="https://img.shields.io/github/stars/nightrome/spindle-lidar?style=for-the-badge&label=stars&color=0b5394" alt="nightrome/spindle-lidar stars" /></a> <a href="https://github.com/nightrome/spindle-lidar/pulls?q=is%3Apr+author%3AAnishMathewOommen+is%3Amerged"><img src="https://img.shields.io/badge/merged-1-2ea043?style=for-the-badge" alt="1 merged" /></a> <a href="https://github.com/nightrome/spindle-lidar/pulls?q=is%3Apr+author%3AAnishMathewOommen"><img src="https://img.shields.io/badge/opened-4-30363d?style=for-the-badge" alt="4 opened" /></a></summary>
 
 | | PR | Contribution | Date |
 | :--: | :-- | :-- | :-- |
