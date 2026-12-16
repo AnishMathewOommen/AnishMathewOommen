@@ -113,15 +113,36 @@ def img(src: str, alt: str) -> str:
     return '<img src="{}" alt="{}" />'.format(src, alt)
 
 
+def link(href: str, inner: str) -> str:
+    """Wrap a badge in a link so clicking it opens a GitHub page, not the image."""
+    return '<a href="{}">{}</a>'.format(href, inner)
+
+
+
+def pr_list(repo: str, *filters: str) -> str:
+    """The project's pull request list, filtered to the pull requests USER opened."""
+    query = " ".join(["is:pr", "author:{}".format(USER), *filters])
+    return "https://github.com/{}/pulls?q={}".format(repo, urllib.parse.quote(query))
+
+
+
 def summary_badges(repo: str, merged: int, total: int) -> str:
-    """A row of equal-height badges: project, stars, merged count, opened count."""
+    """A row of equal-height badges: project, stars, merged count, opened count.
+
+    Each badge links to its GitHub page: the project, its stargazers, and the
+    merged / all pull requests USER opened there.
+    """
     base = "https://img.shields.io/badge"
     return " ".join([
-        img("{}/{}-151b23?{}&logo=github&logoColor=white".format(base, esc(repo), STYLE), repo),
-        img("https://img.shields.io/github/stars/{}?{}&label=stars&color=0b5394".format(repo, STYLE),
-            "{} stars".format(repo)),
-        img("{}/merged-{}-2ea043?{}".format(base, merged, STYLE), "{} merged".format(merged)),
-        img("{}/opened-{}-30363d?{}".format(base, total, STYLE), "{} opened".format(total)),
+        link("https://github.com/{}".format(repo),
+             img("{}/{}-151b23?{}&logo=github&logoColor=white".format(base, esc(repo), STYLE), repo)),
+        link("https://github.com/{}/stargazers".format(repo),
+             img("https://img.shields.io/github/stars/{}?{}&label=stars&color=0b5394".format(repo, STYLE),
+                 "{} stars".format(repo))),
+        link(pr_list(repo, "is:merged"),
+             img("{}/merged-{}-2ea043?{}".format(base, merged, STYLE), "{} merged".format(merged))),
+        link(pr_list(repo),
+             img("{}/opened-{}-30363d?{}".format(base, total, STYLE), "{} opened".format(total))),
     ])
 
 
@@ -177,10 +198,13 @@ def main() -> int:
 
     merged_total = sum(1 for i in items if i["_state"] == "merged")
 
-    badge = img(
-        "https://img.shields.io/badge/upstream%20PRs%20merged-{}-0b5394?{}"
-        "&logo=github&logoColor=white".format(merged_total, STYLE),
-        "{} pull requests merged upstream".format(merged_total))
+    badge = link(
+        "https://github.com/search?type=pullrequests&q={}".format(urllib.parse.quote(
+            "is:pr is:merged author:{} -user:{}".format(USER, USER))),
+        img(
+            "https://img.shields.io/badge/upstream%20PRs%20merged-{}-0b5394?{}"
+            "&logo=github&logoColor=white".format(merged_total, STYLE),
+            "{} pull requests merged upstream".format(merged_total)))
 
     head = ("**{} pull requests merged** into {} project{} I do not own "
             "({} opened in total). Expand a project for every pull request.").format(
