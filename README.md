@@ -51,13 +51,15 @@ open to:  applied ML / robotics collaborations and open-source work
 ## 🌍 Open source
 
 <!-- OSS:START -->
-**23 pull requests merged** into 5 projects I do not own (27 opened in total). Expand a project for every pull request.
+**23 pull requests merged** into 5 projects I do not own (29 opened in total). Expand a project for every pull request.
 
 <details>
-<summary>&nbsp;<a href="https://github.com/ultralytics/ultralytics"><img src="https://img.shields.io/badge/ultralytics%2Fultralytics-151b23?style=for-the-badge&logo=github&logoColor=white" alt="ultralytics/ultralytics" /></a> <a href="https://github.com/ultralytics/ultralytics/stargazers"><img src="https://img.shields.io/github/stars/ultralytics/ultralytics?style=for-the-badge&label=stars&color=0b5394" alt="ultralytics/ultralytics stars" /></a> <a href="https://github.com/ultralytics/ultralytics/pulls?q=is%3Apr%20author%3AAnishMathewOommen%20is%3Amerged"><img src="https://img.shields.io/badge/merged-10-2ea043?style=for-the-badge" alt="10 merged" /></a> <a href="https://github.com/ultralytics/ultralytics/pulls?q=is%3Apr%20author%3AAnishMathewOommen"><img src="https://img.shields.io/badge/opened-12-30363d?style=for-the-badge" alt="12 opened" /></a></summary>
+<summary>&nbsp;<a href="https://github.com/ultralytics/ultralytics"><img src="https://img.shields.io/badge/ultralytics%2Fultralytics-151b23?style=for-the-badge&logo=github&logoColor=white" alt="ultralytics/ultralytics" /></a> <a href="https://github.com/ultralytics/ultralytics/stargazers"><img src="https://img.shields.io/github/stars/ultralytics/ultralytics?style=for-the-badge&label=stars&color=0b5394" alt="ultralytics/ultralytics stars" /></a> <a href="https://github.com/ultralytics/ultralytics/pulls?q=is%3Apr%20author%3AAnishMathewOommen%20is%3Amerged"><img src="https://img.shields.io/badge/merged-10-2ea043?style=for-the-badge" alt="10 merged" /></a> <a href="https://github.com/ultralytics/ultralytics/pulls?q=is%3Apr%20author%3AAnishMathewOommen"><img src="https://img.shields.io/badge/opened-14-30363d?style=for-the-badge" alt="14 opened" /></a></summary>
 
 | | PR | Contribution | Date |
 | :--: | :-- | :-- | :-- |
+| &#128994; | [#27846](https://github.com/ultralytics/ultralytics/pull/27846) | [Fix tiled merges with no boxes on PyTorch 1.8](https://github.com/ultralytics/ultralytics/pull/27846) | `2026-12-19` |
+| &#128994; | [#27844](https://github.com/ultralytics/ultralytics/pull/27844) | [Restore \n line endings in to_csv() output](https://github.com/ultralytics/ultralytics/pull/27844) | `2026-12-19` |
 | &#11036; | [#27659](https://github.com/ultralytics/ultralytics/pull/27659) | [Raise the polars floor to 0.20.4, which Results.to_csv() and benchmark() need](https://github.com/ultralytics/ultralytics/pull/27659) | `2026-12-10` |
 | &#9989; | [#27656](https://github.com/ultralytics/ultralytics/pull/27656) | [Return the model from the custom get_model() examples in the trainer docs](https://github.com/ultralytics/ultralytics/pull/27656) | `2026-12-10` |
 | &#9989; | [#27652](https://github.com/ultralytics/ultralytics/pull/27652) | [Fix Adam/AdamW CUDA training crash on torch 2.0-2.4 with grayscale data, distillation or compile=True](https://github.com/ultralytics/ultralytics/pull/27652) | `2026-12-10` |
