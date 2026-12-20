@@ -5,7 +5,7 @@
 <a href="https://github.com/AnishMathewOommen"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1200&color=58A6FF&center=true&vCenter=true&width=850&height=45&lines=Robotics+software+engineer+%C2%B7+Chennai%2C+India;Autonomous+vehicle+software+%E2%80%94+perception%2C+ROS%2C+mapping%2C+deployment;Open-source+contributor+%C2%B7+Ultralytics+YOLO%2C+depthai-ros;Model+building%2C+AI+agents+and+side+projects+after+hours" alt="Robotics software engineer in Chennai, India" /></a>
 
 <!-- PRS:START -->
-<a href="https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Amerged%20author%3AAnishMathewOommen%20-user%3AAnishMathewOommen"><img src="https://img.shields.io/badge/upstream%20PRs%20merged-23-0b5394?style=for-the-badge&logo=github&logoColor=white" alt="23 pull requests merged upstream" /></a>
+<a href="https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Amerged%20author%3AAnishMathewOommen%20-user%3AAnishMathewOommen"><img src="https://img.shields.io/badge/upstream%20PRs%20merged-25-0b5394?style=for-the-badge&logo=github&logoColor=white" alt="25 pull requests merged upstream" /></a>
 <!-- PRS:END -->
 <a href="https://www.google.com/maps/place/Chennai,+Tamil+Nadu"><img src="https://img.shields.io/badge/Chennai,%20India-UTC%2B5%3A30-151b23?style=for-the-badge" alt="Based in Chennai, India" /></a>
 <a href="https://github.com/AnishMathewOommen"><img src="https://komarev.com/ghpvc/?username=AnishMathewOommen&style=for-the-badge&color=1f6feb&label=PROFILE+VIEWS" alt="Profile views" /></a>
@@ -51,15 +51,15 @@ open to:  applied ML / robotics collaborations and open-source work
 ## 🌍 Open source
 
 <!-- OSS:START -->
-**23 pull requests merged** into 5 projects I do not own (29 opened in total). Expand a project for every pull request.
+**25 pull requests merged** into 5 projects I do not own (29 opened in total). Expand a project for every pull request.
 
 <details>
-<summary>&nbsp;<a href="https://github.com/ultralytics/ultralytics"><img src="https://img.shields.io/badge/ultralytics%2Fultralytics-151b23?style=for-the-badge&logo=github&logoColor=white" alt="ultralytics/ultralytics" /></a> <a href="https://github.com/ultralytics/ultralytics/stargazers"><img src="https://img.shields.io/github/stars/ultralytics/ultralytics?style=for-the-badge&label=stars&color=0b5394" alt="ultralytics/ultralytics stars" /></a> <a href="https://github.com/ultralytics/ultralytics/pulls?q=is%3Apr%20author%3AAnishMathewOommen%20is%3Amerged"><img src="https://img.shields.io/badge/merged-10-2ea043?style=for-the-badge" alt="10 merged" /></a> <a href="https://github.com/ultralytics/ultralytics/pulls?q=is%3Apr%20author%3AAnishMathewOommen"><img src="https://img.shields.io/badge/opened-14-30363d?style=for-the-badge" alt="14 opened" /></a></summary>
+<summary>&nbsp;<a href="https://github.com/ultralytics/ultralytics"><img src="https://img.shields.io/badge/ultralytics%2Fultralytics-151b23?style=for-the-badge&logo=github&logoColor=white" alt="ultralytics/ultralytics" /></a> <a href="https://github.com/ultralytics/ultralytics/stargazers"><img src="https://img.shields.io/github/stars/ultralytics/ultralytics?style=for-the-badge&label=stars&color=0b5394" alt="ultralytics/ultralytics stars" /></a> <a href="https://github.com/ultralytics/ultralytics/pulls?q=is%3Apr%20author%3AAnishMathewOommen%20is%3Amerged"><img src="https://img.shields.io/badge/merged-12-2ea043?style=for-the-badge" alt="12 merged" /></a> <a href="https://github.com/ultralytics/ultralytics/pulls?q=is%3Apr%20author%3AAnishMathewOommen"><img src="https://img.shields.io/badge/opened-14-30363d?style=for-the-badge" alt="14 opened" /></a></summary>
 
 | | PR | Contribution | Date |
 | :--: | :-- | :-- | :-- |
-| &#128994; | [#27846](https://github.com/ultralytics/ultralytics/pull/27846) | [Fix tiled merges with no boxes on PyTorch 1.8](https://github.com/ultralytics/ultralytics/pull/27846) | `2026-12-19` |
-| &#128994; | [#27844](https://github.com/ultralytics/ultralytics/pull/27844) | [Restore \n line endings in to_csv() output](https://github.com/ultralytics/ultralytics/pull/27844) | `2026-12-19` |
+| &#9989; | [#27846](https://github.com/ultralytics/ultralytics/pull/27846) | [Fix tiled merges with no boxes on PyTorch 1.8](https://github.com/ultralytics/ultralytics/pull/27846) | `2026-12-19` |
+| &#9989; | [#27844](https://github.com/ultralytics/ultralytics/pull/27844) | [Restore \n line endings in to_csv() output](https://github.com/ultralytics/ultralytics/pull/27844) | `2026-12-19` |
 | &#11036; | [#27659](https://github.com/ultralytics/ultralytics/pull/27659) | [Raise the polars floor to 0.20.4, which Results.to_csv() and benchmark() need](https://github.com/ultralytics/ultralytics/pull/27659) | `2026-12-10` |
 | &#9989; | [#27656](https://github.com/ultralytics/ultralytics/pull/27656) | [Return the model from the custom get_model() examples in the trainer docs](https://github.com/ultralytics/ultralytics/pull/27656) | `2026-12-10` |
 | &#9989; | [#27652](https://github.com/ultralytics/ultralytics/pull/27652) | [Fix Adam/AdamW CUDA training crash on torch 2.0-2.4 with grayscale data, distillation or compile=True](https://github.com/ultralytics/ultralytics/pull/27652) | `2026-12-10` |
