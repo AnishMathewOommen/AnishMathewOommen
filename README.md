@@ -5,7 +5,7 @@
 <a href="https://github.com/AnishMathewOommen"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1200&color=58A6FF&center=true&vCenter=true&width=850&height=45&lines=Robotics+software+engineer+%C2%B7+Chennai%2C+India;Autonomous+vehicle+software+%E2%80%94+perception%2C+ROS%2C+mapping%2C+deployment;Open-source+contributor+%C2%B7+Ultralytics+YOLO%2C+depthai-ros;Model+building%2C+AI+agents+and+side+projects+after+hours" alt="Robotics software engineer in Chennai, India" /></a>
 
 <!-- PRS:START -->
-<a href="https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Amerged%20author%3AAnishMathewOommen%20-user%3AAnishMathewOommen"><img src="https://img.shields.io/badge/upstream%20PRs%20merged-25-0b5394?style=for-the-badge&logo=github&logoColor=white" alt="25 pull requests merged upstream" /></a>
+<a href="https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Amerged%20author%3AAnishMathewOommen%20-user%3AAnishMathewOommen"><img src="https://img.shields.io/badge/upstream%20PRs%20merged-39-0b5394?style=for-the-badge&logo=github&logoColor=white" alt="39 pull requests merged upstream" /></a>
 <!-- PRS:END -->
 <a href="https://www.google.com/maps/place/Chennai,+Tamil+Nadu"><img src="https://img.shields.io/badge/Chennai,%20India-UTC%2B5%3A30-151b23?style=for-the-badge" alt="Based in Chennai, India" /></a>
 <a href="https://github.com/AnishMathewOommen"><img src="https://komarev.com/ghpvc/?username=AnishMathewOommen&style=for-the-badge&color=1f6feb&label=PROFILE+VIEWS" alt="Profile views" /></a>
@@ -51,7 +51,7 @@ open to:  applied ML / robotics collaborations and open-source work
 ## 🌍 Open source
 
 <!-- OSS:START -->
-**25 pull requests merged** into 5 projects I do not own (29 opened in total). Expand a project for every pull request.
+**39 pull requests merged** into 7 projects I do not own (47 opened in total). Expand a project for every pull request.
 
 <details>
 <summary>&nbsp;<a href="https://github.com/ultralytics/ultralytics"><img src="https://img.shields.io/badge/ultralytics%2Fultralytics-151b23?style=for-the-badge&logo=github&logoColor=white" alt="ultralytics/ultralytics" /></a> <a href="https://github.com/ultralytics/ultralytics/stargazers"><img src="https://img.shields.io/github/stars/ultralytics/ultralytics?style=for-the-badge&label=stars&color=0b5394" alt="ultralytics/ultralytics stars" /></a> <a href="https://github.com/ultralytics/ultralytics/pulls?q=is%3Apr%20author%3AAnishMathewOommen%20is%3Amerged"><img src="https://img.shields.io/badge/merged-12-2ea043?style=for-the-badge" alt="12 merged" /></a> <a href="https://github.com/ultralytics/ultralytics/pulls?q=is%3Apr%20author%3AAnishMathewOommen"><img src="https://img.shields.io/badge/opened-14-30363d?style=for-the-badge" alt="14 opened" /></a></summary>
@@ -72,6 +72,17 @@ open to:  applied ML / robotics collaborations and open-source work
 | &#9989; | [#27595](https://github.com/ultralytics/ultralytics/pull/27595) | [Fix SystemLogger() crashing on Python 3.8](https://github.com/ultralytics/ultralytics/pull/27595) | `2026-12-07` |
 | &#9989; | [#27585](https://github.com/ultralytics/ultralytics/pull/27585) | [Fix silently wrong CPU predictions on PyTorch 1.8 with 9 or more CPUs](https://github.com/ultralytics/ultralytics/pull/27585) | `2026-12-07` |
 | &#9989; | [#27582](https://github.com/ultralytics/ultralytics/pull/27582) | [Fix drive discovery for Platform disk metrics on Ubuntu 20.04, RHEL 8 and other util-linux<2.37 hosts](https://github.com/ultralytics/ultralytics/pull/27582) | `2026-12-07` |
+
+</details>
+
+<details>
+<summary>&nbsp;<a href="https://github.com/PlotJuggler/PlotJuggler"><img src="https://img.shields.io/badge/PlotJuggler%2FPlotJuggler-151b23?style=for-the-badge&logo=github&logoColor=white" alt="PlotJuggler/PlotJuggler" /></a> <a href="https://github.com/PlotJuggler/PlotJuggler/stargazers"><img src="https://img.shields.io/github/stars/PlotJuggler/PlotJuggler?style=for-the-badge&label=stars&color=0b5394" alt="PlotJuggler/PlotJuggler stars" /></a> <a href="https://github.com/PlotJuggler/PlotJuggler/pulls?q=is%3Apr%20author%3AAnishMathewOommen%20is%3Amerged"><img src="https://img.shields.io/badge/merged-3-2ea043?style=for-the-badge" alt="3 merged" /></a> <a href="https://github.com/PlotJuggler/PlotJuggler/pulls?q=is%3Apr%20author%3AAnishMathewOommen"><img src="https://img.shields.io/badge/opened-3-30363d?style=for-the-badge" alt="3 opened" /></a></summary>
+
+| | PR | Contribution | Date |
+| :--: | :-- | :-- | :-- |
+| &#9989; | [#1881](https://github.com/PlotJuggler/PlotJuggler/pull/1881) | [fix(datastore): Arrow nulls stay null when null_count is not computed](https://github.com/PlotJuggler/PlotJuggler/pull/1881) | `2026-12-22` |
+| &#9989; | [#1880](https://github.com/PlotJuggler/PlotJuggler/pull/1880) | [fix(scene3d): a URDF material defined in a link colors later links](https://github.com/PlotJuggler/PlotJuggler/pull/1880) | `2026-12-22` |
+| &#9989; | [#1879](https://github.com/PlotJuggler/PlotJuggler/pull/1879) | [fix(plotting): XY plots follow time when a late batch overlaps earlier rows](https://github.com/PlotJuggler/PlotJuggler/pull/1879) | `2026-12-22` |
 
 </details>
 
@@ -98,6 +109,29 @@ open to:  applied ML / robotics collaborations and open-source work
 | &#9989; | [#768](https://github.com/rsasaki0109/lidar_slam/pull/768) | [lidarslam-map: verify the map with the interpreter that runs the product](https://github.com/rsasaki0109/lidar_slam/pull/768) | `2026-12-14` |
 | &#9989; | [#767](https://github.com/rsasaki0109/lidar_slam/pull/767) | [lidarslam-map: map Livox CustomMsg bags with the core engine](https://github.com/rsasaki0109/lidar_slam/pull/767) | `2026-12-14` |
 | &#9989; | [#766](https://github.com/rsasaki0109/lidar_slam/pull/766) | [scanmatcher: fix IMU deskew when the scan starts outside the IMU buffer](https://github.com/rsasaki0109/lidar_slam/pull/766) | `2026-12-14` |
+
+</details>
+
+<details>
+<summary>&nbsp;<a href="https://github.com/facontidavide/cloudini"><img src="https://img.shields.io/badge/facontidavide%2Fcloudini-151b23?style=for-the-badge&logo=github&logoColor=white" alt="facontidavide/cloudini" /></a> <a href="https://github.com/facontidavide/cloudini/stargazers"><img src="https://img.shields.io/github/stars/facontidavide/cloudini?style=for-the-badge&label=stars&color=0b5394" alt="facontidavide/cloudini stars" /></a> <a href="https://github.com/facontidavide/cloudini/pulls?q=is%3Apr%20author%3AAnishMathewOommen%20is%3Amerged"><img src="https://img.shields.io/badge/merged-11-2ea043?style=for-the-badge" alt="11 merged" /></a> <a href="https://github.com/facontidavide/cloudini/pulls?q=is%3Apr%20author%3AAnishMathewOommen"><img src="https://img.shields.io/badge/opened-15-30363d?style=for-the-badge" alt="15 opened" /></a></summary>
+
+| | PR | Contribution | Date |
+| :--: | :-- | :-- | :-- |
+| &#128994; | [#204](https://github.com/facontidavide/cloudini/pull/204) | [fix: encode all the elements of the PointCloud2 fields with count > 1](https://github.com/facontidavide/cloudini/pull/204) | `2026-12-23` |
+| &#9989; | [#202](https://github.com/facontidavide/cloudini/pull/202) | [fix(py): decode_mcap.py failed on MCAP files without summary or statistics](https://github.com/facontidavide/cloudini/pull/202) | `2026-12-22` |
+| &#9989; | [#201](https://github.com/facontidavide/cloudini/pull/201) | [fix(py): support INT64 and UINT64 fields](https://github.com/facontidavide/cloudini/pull/201) | `2026-12-22` |
+| &#9989; | [#200](https://github.com/facontidavide/cloudini/pull/200) | [fix(py): decode_message() with clouds larger than 32 MB and empty clouds](https://github.com/facontidavide/cloudini/pull/200) | `2026-12-22` |
+| &#128994; | [#199](https://github.com/facontidavide/cloudini/pull/199) | [fix(tools): decode bags that also have topics compressed by other plugins](https://github.com/facontidavide/cloudini/pull/199) | `2026-12-22` |
+| &#9989; | [#198](https://github.com/facontidavide/cloudini/pull/198) | [fix(tools): the rosbag converter dropped the attachments of the MCAP file](https://github.com/facontidavide/cloudini/pull/198) | `2026-12-22` |
+| &#9989; | [#197](https://github.com/facontidavide/cloudini/pull/197) | [fix(pcl): encode 64-bit integer fields](https://github.com/facontidavide/cloudini/pull/197) | `2026-12-22` |
+| &#9989; | [#196](https://github.com/facontidavide/cloudini/pull/196) | [fix: remove the row padding of PointCloud2 before encoding](https://github.com/facontidavide/cloudini/pull/196) | `2026-12-22` |
+| &#128994; | [#195](https://github.com/facontidavide/cloudini/pull/195) | [fix(ros): the topic converter ended on a message that it could not convert](https://github.com/facontidavide/cloudini/pull/195) | `2026-12-22` |
+| &#9989; | [#194](https://github.com/facontidavide/cloudini/pull/194) | [fix(ros): use after free when a cloud outlives CloudiniSubscriberPCL](https://github.com/facontidavide/cloudini/pull/194) | `2026-12-22` |
+| &#9989; | [#193](https://github.com/facontidavide/cloudini/pull/193) | [fix(ros): CloudiniSubscriberPCL lost header and is_dense, and dropped empty clouds](https://github.com/facontidavide/cloudini/pull/193) | `2026-12-22` |
+| &#9989; | [#192](https://github.com/facontidavide/cloudini/pull/192) | [fix(ros): plugins report errors instead of ending the process; decode empty clouds](https://github.com/facontidavide/cloudini/pull/192) | `2026-12-22` |
+| &#9989; | [#191](https://github.com/facontidavide/cloudini/pull/191) | [fix(tools): MCAP channels without schema crashed the converter](https://github.com/facontidavide/cloudini/pull/191) | `2026-12-22` |
+| &#9989; | [#190](https://github.com/facontidavide/cloudini/pull/190) | [fix(ros): the publisher plugin did not set CompressedPointCloud2::format](https://github.com/facontidavide/cloudini/pull/190) | `2026-12-22` |
+| &#128994; | [#189](https://github.com/facontidavide/cloudini/pull/189) | [fix(ros): plugin parameters of one topic changed all the topics of the node](https://github.com/facontidavide/cloudini/pull/189) | `2026-12-22` |
 
 </details>
 
