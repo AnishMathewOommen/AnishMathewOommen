@@ -5,7 +5,7 @@
 <a href="https://github.com/AnishMathewOommen"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1200&color=58A6FF&center=true&vCenter=true&width=850&height=45&lines=Robotics+software+engineer+%C2%B7+Chennai%2C+India;Autonomous+vehicle+software+%E2%80%94+perception%2C+ROS%2C+mapping%2C+deployment;Open-source+contributor+%C2%B7+Ultralytics+YOLO%2C+depthai-ros;Model+building%2C+AI+agents+and+side+projects+after+hours" alt="Robotics software engineer in Chennai, India" /></a>
 
 <!-- PRS:START -->
-<a href="https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Amerged%20author%3AAnishMathewOommen%20-user%3AAnishMathewOommen"><img src="https://img.shields.io/badge/upstream%20PRs%20merged-39-0b5394?style=for-the-badge&logo=github&logoColor=white" alt="39 pull requests merged upstream" /></a>
+<a href="https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Amerged%20author%3AAnishMathewOommen%20-user%3AAnishMathewOommen"><img src="https://img.shields.io/badge/upstream%20PRs%20merged-48-0b5394?style=for-the-badge&logo=github&logoColor=white" alt="48 pull requests merged upstream" /></a>
 <!-- PRS:END -->
 <a href="https://www.google.com/maps/place/Chennai,+Tamil+Nadu"><img src="https://img.shields.io/badge/Chennai,%20India-UTC%2B5%3A30-151b23?style=for-the-badge" alt="Based in Chennai, India" /></a>
 <a href="https://github.com/AnishMathewOommen"><img src="https://komarev.com/ghpvc/?username=AnishMathewOommen&style=for-the-badge&color=1f6feb&label=PROFILE+VIEWS" alt="Profile views" /></a>
@@ -51,7 +51,7 @@ open to:  applied ML / robotics collaborations and open-source work
 ## 🌍 Open source
 
 <!-- OSS:START -->
-**39 pull requests merged** into 7 projects I do not own (47 opened in total). Expand a project for every pull request.
+**48 pull requests merged** into 7 projects I do not own (57 opened in total). Expand a project for every pull request.
 
 <details>
 <summary>&nbsp;<a href="https://github.com/ultralytics/ultralytics"><img src="https://img.shields.io/badge/ultralytics%2Fultralytics-151b23?style=for-the-badge&logo=github&logoColor=white" alt="ultralytics/ultralytics" /></a> <a href="https://github.com/ultralytics/ultralytics/stargazers"><img src="https://img.shields.io/github/stars/ultralytics/ultralytics?style=for-the-badge&label=stars&color=0b5394" alt="ultralytics/ultralytics stars" /></a> <a href="https://github.com/ultralytics/ultralytics/pulls?q=is%3Apr%20author%3AAnishMathewOommen%20is%3Amerged"><img src="https://img.shields.io/badge/merged-12-2ea043?style=for-the-badge" alt="12 merged" /></a> <a href="https://github.com/ultralytics/ultralytics/pulls?q=is%3Apr%20author%3AAnishMathewOommen"><img src="https://img.shields.io/badge/opened-14-30363d?style=for-the-badge" alt="14 opened" /></a></summary>
@@ -113,11 +113,21 @@ open to:  applied ML / robotics collaborations and open-source work
 </details>
 
 <details>
-<summary>&nbsp;<a href="https://github.com/facontidavide/cloudini"><img src="https://img.shields.io/badge/facontidavide%2Fcloudini-151b23?style=for-the-badge&logo=github&logoColor=white" alt="facontidavide/cloudini" /></a> <a href="https://github.com/facontidavide/cloudini/stargazers"><img src="https://img.shields.io/github/stars/facontidavide/cloudini?style=for-the-badge&label=stars&color=0b5394" alt="facontidavide/cloudini stars" /></a> <a href="https://github.com/facontidavide/cloudini/pulls?q=is%3Apr%20author%3AAnishMathewOommen%20is%3Amerged"><img src="https://img.shields.io/badge/merged-11-2ea043?style=for-the-badge" alt="11 merged" /></a> <a href="https://github.com/facontidavide/cloudini/pulls?q=is%3Apr%20author%3AAnishMathewOommen"><img src="https://img.shields.io/badge/opened-15-30363d?style=for-the-badge" alt="15 opened" /></a></summary>
+<summary>&nbsp;<a href="https://github.com/facontidavide/cloudini"><img src="https://img.shields.io/badge/facontidavide%2Fcloudini-151b23?style=for-the-badge&logo=github&logoColor=white" alt="facontidavide/cloudini" /></a> <a href="https://github.com/facontidavide/cloudini/stargazers"><img src="https://img.shields.io/github/stars/facontidavide/cloudini?style=for-the-badge&label=stars&color=0b5394" alt="facontidavide/cloudini stars" /></a> <a href="https://github.com/facontidavide/cloudini/pulls?q=is%3Apr%20author%3AAnishMathewOommen%20is%3Amerged"><img src="https://img.shields.io/badge/merged-20-2ea043?style=for-the-badge" alt="20 merged" /></a> <a href="https://github.com/facontidavide/cloudini/pulls?q=is%3Apr%20author%3AAnishMathewOommen"><img src="https://img.shields.io/badge/opened-25-30363d?style=for-the-badge" alt="25 opened" /></a></summary>
 
 | | PR | Contribution | Date |
 | :--: | :-- | :-- | :-- |
-| &#128994; | [#204](https://github.com/facontidavide/cloudini/pull/204) | [fix: encode all the elements of the PointCloud2 fields with count > 1](https://github.com/facontidavide/cloudini/pull/204) | `2026-12-23` |
+| &#9989; | [#214](https://github.com/facontidavide/cloudini/pull/214) | [fix(tools): report wrong options instead of aborting](https://github.com/facontidavide/cloudini/pull/214) | `2026-12-23` |
+| &#128994; | [#213](https://github.com/facontidavide/cloudini/pull/213) | [feat(tools): the rosbag converter converts split bags](https://github.com/facontidavide/cloudini/pull/213) | `2026-12-23` |
+| &#9989; | [#212](https://github.com/facontidavide/cloudini/pull/212) | [feat(tools): mcap_header_inspector prints the header of every topic](https://github.com/facontidavide/cloudini/pull/212) | `2026-12-23` |
+| &#9989; | [#211](https://github.com/facontidavide/cloudini/pull/211) | [fix(pcl): define PCLPointCloudEncode/Decode for pcl::PointCloud<PointT>](https://github.com/facontidavide/cloudini/pull/211) | `2026-12-23` |
+| &#128994; | [#210](https://github.com/facontidavide/cloudini/pull/210) | [fix(tools): mcap_cutter dropped the QoS of the topics](https://github.com/facontidavide/cloudini/pull/210) | `2026-12-23` |
+| &#128994; | [#209](https://github.com/facontidavide/cloudini/pull/209) | [fix(tools): the rosbag converter accepted resolutions that cannot be decoded](https://github.com/facontidavide/cloudini/pull/209) | `2026-12-23` |
+| &#9989; | [#208](https://github.com/facontidavide/cloudini/pull/208) | [fix(tools): report the parts of an MCAP file that cannot be read](https://github.com/facontidavide/cloudini/pull/208) | `2026-12-23` |
+| &#128994; | [#207](https://github.com/facontidavide/cloudini/pull/207) | [fix(tools): pcd_to_cloudini_converter ignored three of its options](https://github.com/facontidavide/cloudini/pull/207) | `2026-12-23` |
+| &#9989; | [#206](https://github.com/facontidavide/cloudini/pull/206) | [fix(tools): refuse an output that is the input file](https://github.com/facontidavide/cloudini/pull/206) | `2026-12-23` |
+| &#9989; | [#205](https://github.com/facontidavide/cloudini/pull/205) | [fix(tools): the rosbag converter aborted with a filename without directory](https://github.com/facontidavide/cloudini/pull/205) | `2026-12-23` |
+| &#9989; | [#204](https://github.com/facontidavide/cloudini/pull/204) | [fix: encode all the elements of the PointCloud2 fields with count > 1](https://github.com/facontidavide/cloudini/pull/204) | `2026-12-23` |
 | &#9989; | [#202](https://github.com/facontidavide/cloudini/pull/202) | [fix(py): decode_mcap.py failed on MCAP files without summary or statistics](https://github.com/facontidavide/cloudini/pull/202) | `2026-12-22` |
 | &#9989; | [#201](https://github.com/facontidavide/cloudini/pull/201) | [fix(py): support INT64 and UINT64 fields](https://github.com/facontidavide/cloudini/pull/201) | `2026-12-22` |
 | &#9989; | [#200](https://github.com/facontidavide/cloudini/pull/200) | [fix(py): decode_message() with clouds larger than 32 MB and empty clouds](https://github.com/facontidavide/cloudini/pull/200) | `2026-12-22` |
@@ -125,13 +135,13 @@ open to:  applied ML / robotics collaborations and open-source work
 | &#9989; | [#198](https://github.com/facontidavide/cloudini/pull/198) | [fix(tools): the rosbag converter dropped the attachments of the MCAP file](https://github.com/facontidavide/cloudini/pull/198) | `2026-12-22` |
 | &#9989; | [#197](https://github.com/facontidavide/cloudini/pull/197) | [fix(pcl): encode 64-bit integer fields](https://github.com/facontidavide/cloudini/pull/197) | `2026-12-22` |
 | &#9989; | [#196](https://github.com/facontidavide/cloudini/pull/196) | [fix: remove the row padding of PointCloud2 before encoding](https://github.com/facontidavide/cloudini/pull/196) | `2026-12-22` |
-| &#128994; | [#195](https://github.com/facontidavide/cloudini/pull/195) | [fix(ros): the topic converter ended on a message that it could not convert](https://github.com/facontidavide/cloudini/pull/195) | `2026-12-22` |
+| &#9989; | [#195](https://github.com/facontidavide/cloudini/pull/195) | [fix(ros): the topic converter ended on a message that it could not convert](https://github.com/facontidavide/cloudini/pull/195) | `2026-12-23` |
 | &#9989; | [#194](https://github.com/facontidavide/cloudini/pull/194) | [fix(ros): use after free when a cloud outlives CloudiniSubscriberPCL](https://github.com/facontidavide/cloudini/pull/194) | `2026-12-22` |
 | &#9989; | [#193](https://github.com/facontidavide/cloudini/pull/193) | [fix(ros): CloudiniSubscriberPCL lost header and is_dense, and dropped empty clouds](https://github.com/facontidavide/cloudini/pull/193) | `2026-12-22` |
 | &#9989; | [#192](https://github.com/facontidavide/cloudini/pull/192) | [fix(ros): plugins report errors instead of ending the process; decode empty clouds](https://github.com/facontidavide/cloudini/pull/192) | `2026-12-22` |
 | &#9989; | [#191](https://github.com/facontidavide/cloudini/pull/191) | [fix(tools): MCAP channels without schema crashed the converter](https://github.com/facontidavide/cloudini/pull/191) | `2026-12-22` |
 | &#9989; | [#190](https://github.com/facontidavide/cloudini/pull/190) | [fix(ros): the publisher plugin did not set CompressedPointCloud2::format](https://github.com/facontidavide/cloudini/pull/190) | `2026-12-22` |
-| &#128994; | [#189](https://github.com/facontidavide/cloudini/pull/189) | [fix(ros): plugin parameters of one topic changed all the topics of the node](https://github.com/facontidavide/cloudini/pull/189) | `2026-12-22` |
+| &#9989; | [#189](https://github.com/facontidavide/cloudini/pull/189) | [fix(ros): plugin parameters of one topic changed all the topics of the node](https://github.com/facontidavide/cloudini/pull/189) | `2026-12-23` |
 
 </details>
 
